@@ -1,6 +1,7 @@
 FROM  node:24-alpine as yarn-install
 WORKDIR /app
 COPY package.json yarn.lock ./
+COPY compat ./compat
 RUN apk update && \
     apk upgrade && \
     apk add --no-cache --virtual build-dependencies bash git openssh python3 make g++ && \
