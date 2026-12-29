@@ -163,33 +163,33 @@ export default function Home(props) {
 
     return (
         <main className="container">
-            <h5 className="text-left mb-3">Token detail</h5>
-            <section className="row text-left">
+            <h5 className="text-start mb-3">Token detail</h5>
+            <section className="row text-start">
                 <div className="col-4">
                     <div className="bg-white rounded p-3 shadow">
-                        <div className="font-weight-bold">Asset name</div>
+                        <div className="fw-bold">Asset name</div>
                         <div style={{color: '#FF6895', fontSize: '1.4rem'}}>{homeState.tokenName || 'Not connected to web3 yet'}</div>
                     </div>
                 </div>
 
                 <div className="col-4">
                     <div className="bg-white rounded p-3 shadow">
-                        <div className="font-weight-bold">Holdings</div>
+                        <div className="fw-bold">Holdings</div>
                         <div style={{color: '#5666F6', fontSize: '1.4rem'}}>{homeState.tokenBalance || 0}</div>
                     </div>
                 </div>
 
                 <div className="col-4">
                     <div className="bg-white rounded p-3 shadow">
-                        <div className="font-weight-bold">Type</div>
+                        <div className="fw-bold">Type</div>
                         <div style={{color: '#6F7174', fontSize: '1.4rem'}}>Future Options (LIVE)</div>
                     </div>
                 </div>
             </section>
-            <section className="row text-left mt-3">
+            <section className="row text-start mt-3">
                 <div className="col col-8">
                     <div className="bg-white rounded p-3 shadow">
-                        <div className="font-weight-bold mb-3" style={{color: '#5FC5A6', fontSize: '1.4rem'}}>
+                        <div className="fw-bold mb-3" style={{color: '#5FC5A6', fontSize: '1.4rem'}}>
                             Exchange value of DaiCmp
                         </div>
                         <Chart
@@ -202,17 +202,17 @@ export default function Home(props) {
 
                 <div className="col col-4">
                     <div className="bg-white rounded p-3 shadow">
-                        <div className="font-weight-bold">Expiring</div>
+                        <div className="fw-bold">Expiring</div>
                         <div style={{color: '#6F7174', fontSize: '1.4rem'}}>2020 January 1</div>
                     </div>
                     <div className="bg-white rounded p-3 mt-3 shadow">
-                      <div className="font-weight-bold mb-3">Actions</div>
+                      <div className="fw-bold mb-3">Actions</div>
                         <input type="number" min="0" className="w-100" onChange={e => setBuyAmount(e.target.value)} placeholder={'mETH'}/>
-                      <button style={{ marginBottom: '5px' }} className="mt-3 btn btn-primary btn-block font-weight-bold" onClick={() => buyToken()}>
+                      <button style={{ marginBottom: '5px' }} className="mt-3 btn btn-primary text-white w-100 d-block fw-bold" onClick={() => buyToken()}>
                           Direct buy
                       </button>
-                      <a href="http://localhost:3001/">
-                          <button class="btn btn-primary btn-block font-weight-bold">
+                      <a className="text-decoration-none" href="http://localhost:3001/">
+                          <button className="btn btn-primary text-white w-100 d-block fw-bold">
                               Peer exchange
                           </button>
                       </a>
@@ -220,7 +220,7 @@ export default function Home(props) {
                 </div>
             </section>
 
-            <h5 className="text-left mt-4">Token list</h5>
+            <h5 className="text-start mt-4">Token list</h5>
             <div className="p-3">
                 <AssetRowHeader/>
                 <AssetRow name="Compound DefiDy" index={1} category="Future Options (LIVE)" locked={homeState.tokenBalance || 0} web3={props.web3}/>

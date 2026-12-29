@@ -1,11 +1,10 @@
 const express = require("express");
-const { decorateApp } = require("@awaitjs/express");
-const app = decorateApp(express());
+const app = express();
 
 // Calls a function on every request.
 async function triggerOnRequest(fn) {
   // GCP PubSub pushes come as POSTs.
-  app.postAsync("/", async (req, res) => {
+  app.post("/", async (req, res) => {
     console.log("Received a request.");
 
     await fn();

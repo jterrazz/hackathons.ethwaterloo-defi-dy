@@ -14,8 +14,8 @@ export function buyToken(props) {
 
 export default function AssetRow(props) {
     return (	
-        <div className="row bg-white text-left shadow">
-            <div className="col col-1 p-3 font-weight-bold text-center">
+        <div className="row bg-white text-start shadow">
+            <div className="col col-1 p-3 fw-bold text-center">
                 {props.index}	
             </div>	
             <div className="col col-3 p-3">	
@@ -24,10 +24,10 @@ export default function AssetRow(props) {
             <div className="col col-3 p-3">
                 {props.category}	
             </div>	
-            <div className="col col-1 p-3  text-right">
+            <div className="col col-1 p-3  text-end">
                 {props.locked}	
             </div>	
-            <div className="col col-2 p-3 text-right text-warning">
+            <div className="col col-2 p-3 text-end text-warning">
                 31 days
             </div>	
             <div className="col col-2 d-flex justify-content-end align-items-center">

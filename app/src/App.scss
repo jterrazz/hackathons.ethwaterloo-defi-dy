@@ -1,7 +1,60 @@
+@use "sass:color";
+@import "bootstrap/dist/css/bootstrap.css";
+
+$primary: #586aec;
+$secondary: #ee7494;
+
+// The distributed CSS keeps Bootstrap's SVG data URLs intact on Sass 2.
+:root {
+  --bs-body-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --bs-border-radius: .25rem;
+  --bs-link-color-rgb: 88, 106, 236;
+  --bs-link-hover-color-rgb: 70, 85, 189;
+}
+
 .App {
   text-align: center;
 }
 
-$primary: rgb(88, 106, 236);
-$secondary: rgb(238, 116, 148);
-@import '~bootstrap/scss/bootstrap.scss';
+.App .container {
+  @media (min-width: 1400px) {
+    max-width: 1140px;
+  }
+}
+
+.App .row, .App .container {
+  --bs-gutter-x: 30px;
+}
+
+.App .row > * {
+  position: relative;
+}
+
+.btn-primary, .btn-secondary {
+  --bs-btn-bg: var(--token-color);
+  --bs-btn-border-color: var(--token-color);
+  --bs-btn-hover-border-color: var(--token-edge);
+  --bs-btn-active-border-color: var(--token-edge);
+  --bs-btn-disabled-bg: var(--token-color);
+  --bs-btn-disabled-border-color: var(--token-color);
+}
+
+@each $role, $value in (primary: $primary, secondary: $secondary) {
+  .btn-#{$role} {
+    --token-color: #{$value};
+    --token-edge: #{color.mix(white, $value, 10%)};
+    --bs-btn-hover-bg: #{color.mix(white, $value, 15%)};
+    --bs-btn-active-bg: #{color.mix(white, $value, 20%)};
+  }
+}
+
+// This control keeps the native button border and Bootstrap's theme colors.
+.App .btn-secondary {
+  background-color: var(--bs-btn-bg);
+  border-color: var(--bs-btn-border-color);
+
+  &:hover, &:focus {
+    background-color: var(--bs-btn-hover-bg);
+    border-color: var(--bs-btn-hover-border-color);
+  }
+}

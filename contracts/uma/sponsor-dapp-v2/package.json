@@ -7,16 +7,17 @@
     "@drizzle/store": "^1.5.3",
     "classnames": "^2.5.1",
     "moment": "^2.31.0",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2",
-    "react-ga": "^2.7.0",
-    "react-redux": "^7.2.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-ga": "^3.3.1",
+    "react-redux": "^9.3.3",
     "react-router-dom": "^5.3.4",
     "react-scripts": "5.0.1",
-    "react-svg": "^10.0.26",
+    "react-svg": "^19.2.13",
     "react-transition-group": "^4.4.5",
-    "redux": "^4.2.1",
-    "sass": "^1.109.0"
+    "redux": "^5.0.1",
+    "sass": "^2.3.0",
+    "prop-types": "^15.8.1"
   },
   "devDependencies": {
     "node-polyfill-webpack-plugin": "^4.1.0",
@@ -69,7 +70,8 @@
     "**/css-what": "8.1.0",
     "**/jsdom/http-proxy-agent": "5.0.0",
     "**/react-scripts/webpack-dev-server": "file:../../../compat/dev-server",
-    "**/uuid": "14.0.3"
+    "**/uuid": "14.0.3",
+    "**/react-scripts/sass-loader": "17.2.0"
   },
   "engines": {
     "node": ">=24"
