@@ -4,7 +4,6 @@ const { decryptMessage, encryptMessage, deriveKeyPairFromSignatureTruffle } = re
 const { computeTopicHash, getKeyGenMessage } = require("../../common/EncryptionHelper");
 const publicNetworks = require("../../common/PublicNetworks");
 const sendgrid = require("@sendgrid/mail");
-const fetch = require("node-fetch");
 require("dotenv").config();
 const gmailSend = require("gmail-send")();
 const moment = require("moment");

@@ -89,6 +89,24 @@ so that Yarn can update their transitive dependencies.
 These checks do not deploy contracts or validate live transactions. The archival
 release scripts and documentation generator are outside this local build.
 
+### Client and server checks
+
+The single-page token app uses React 19 and Bootstrap 5. It renders the
+same view at the root and on deep links, so it needs no router. The sponsor
+app uses React 18, the newest major supported by its analytics integration.
+Its Drizzle store keeps its own Redux 4 dependency. Both apps use the
+modern Sass loader with the Node.js version above.
+
+The two price scripts read JSON with the built-in Node.js fetch API.
+Quote values containing a literal `#` in dotenv files. The following
+test uses a loopback server and a synthetic callback to verify the Express
+handler, including the error response. It needs no credentials.
+
+```sh
+cd contracts/uma
+node --test compat/serving.test.cjs
+```
+
 ## They talk about us
 
 - [In the Defiant](https://thedefiant.substack.com/p/ethereum-hackers-built-key-infrastructure?utm_campaign=post&utm_medium=web&utm_source=copy)

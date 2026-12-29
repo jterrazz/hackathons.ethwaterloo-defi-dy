@@ -1,10 +1,6 @@
 import React from 'react';
 import './App.scss';
 
-import {
-    BrowserRouter as Router,
-    Switch
-} from "react-router-dom";
 
 import Fortmatic from 'fortmatic'
 import Web3 from 'web3'
@@ -21,11 +17,7 @@ function App() {
         <div className="mb-3">
             <TheHeader/>
         </div>
-        <Router>
-            <Switch path="/">
-                <Home web3={web3}/>
-            </Switch>
-        </Router>
+        <Home web3={web3}/>
     </div>
   );
 }

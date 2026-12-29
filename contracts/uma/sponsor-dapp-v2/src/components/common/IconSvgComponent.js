@@ -2,7 +2,7 @@
  * @ External Dependencies
  */
 import React from "react";
-import ReactSVG from "react-svg";
+import { ReactSVG } from "react-svg";
 
 const IconSvgComponent = ({ iconPath, additionalClass }) => {
   let classAddition = "";

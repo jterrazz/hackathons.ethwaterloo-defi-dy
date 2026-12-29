@@ -1,7 +1,6 @@
 const BigNumber = require("bignumber.js");
 const ManualPriceFeed = artifacts.require("ManualPriceFeed");
 const assert = require("assert");
-const fetch = require("node-fetch");
 const util = require("util");
 const commandlineUtil = require("./CommandlineUtil");
 const identifiers = require("../config/identifiers");
