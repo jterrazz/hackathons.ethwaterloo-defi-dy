@@ -1,0 +1,8 @@
+{
+    "name": "@local/uuid",
+    "version": "1.0.0",
+    "private": true,
+    "dependencies": {
+        "uuid-runtime": "npm:uuid@14.0.3"
+    }
+}
