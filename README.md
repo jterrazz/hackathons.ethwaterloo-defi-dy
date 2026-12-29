@@ -28,6 +28,7 @@ fills missing public files and Sass modules from the matching revision of
 UMA Protocol and preserves local edits.
 
 ```bash
+(cd contracts/uma && yarn test:truffle-db)
 (cd contracts/uma && yarn compile:tokensale && yarn compile:local)
 for dir in contracts/uma/sponsor-dapp-v2 contracts/uma/voter-dapp
 do
@@ -50,12 +51,15 @@ The `0xapp` tests use Jest 27 through Create React App. Babel compiles the
 DOM packages for this older runner. Jest maps the two entities subpaths used
 by parse5 to their published files because it cannot resolve package exports.
 
-The Truffle database uses GraphQL 15. Its schema, delegation and mock
-packages move together so they can use [GraphQL Tools utilities 12.1](https://github.com/advisories/GHSA-7mx3-vvmw-hjmv).
-PouchDB 9 uses Level 7 here so the native LevelDOWN driver loads on Apple
-silicon with install scripts disabled. Keep this demo offline. The old
-[server package](https://github.com/advisories/GHSA-mp6q-xf9x-fwf7) has no
-patched release compatible with Truffle.
+Truffle DB uses two local adapters for [Apollo Server 6](https://www.apollographql.com/docs/apollo-server/migration)
+and GraphQL 17. [The executor](contracts/uma/compat/execute/index.js) maps Truffle's positional
+arguments to a single options object. [The server](contracts/uma/compat/apollo/index.js) passes the
+workspace to each request and returns the single result Truffle expects.
+Remove these adapters when the project no longer needs the older Truffle API.
+The [database tests](contracts/uma/compat/truffle.test.cjs) use memory and a temporary loopback port.
+
+PouchDB 9 uses Level 7 so the native LevelDOWN driver loads on Apple silicon
+with install scripts disabled. Keep this demo offline.
 
 UMA uses the unbundled Ganache Core and CLI from the Ganache 7.9.2 release
 so that Yarn can update their transitive dependencies.
