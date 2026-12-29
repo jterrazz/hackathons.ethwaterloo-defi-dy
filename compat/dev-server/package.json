@@ -1,0 +1,13 @@
+{
+  "name": "@local/cra-dev-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.cjs",
+  "dependencies": {
+    "express": "5.3.0",
+    "webpack-server": "npm:webpack-dev-server@6.4.1"
+  },
+  "peerDependencies": {
+    "webpack": "^5.101.0"
+  }
+}
