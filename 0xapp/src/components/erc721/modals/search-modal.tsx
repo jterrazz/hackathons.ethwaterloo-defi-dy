@@ -139,7 +139,7 @@ class SearchModal extends React.Component<Props, State> {
         const searchResult = filterCollectibleByName(collectibles, searchText);
         const shouldShowResults = searchText.length > 0;
 
-        const modalTheme = {
+        const modalTheme: Modal.Styles = {
             ...theme.modalTheme,
             content: {
                 ...theme.modalTheme.content,

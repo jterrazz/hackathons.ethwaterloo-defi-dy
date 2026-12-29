@@ -169,7 +169,7 @@ describe('TradeButton', () => {
             );
 
             // then
-            expect(wrapper.html()).toBeNull();
+            expect(wrapper.isEmptyRender()).toBe(true);
         });
     });
 });

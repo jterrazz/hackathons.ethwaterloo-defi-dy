@@ -3,30 +3,32 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "axios": "^0.19.0",
-    "classnames": "^2.2.6",
-    "moment": "^2.24.0",
-    "node-sass": "^4.12.0",
-    "drizzle": "github:UMAprotocol/drizzle#1.4.0-fix2",
-    "drizzle-react": "github:UMAprotocol/drizzle-react#develop",
-    "react": "^16.8.6",
-    "react-dom": "^16.8.6",
-    "react-ga": "^2.5.7",
-    "react-redux": "^7.1.0",
-    "react-router-dom": "^5.0.1",
-    "react-scripts": "3.0.1",
-    "react-svg": "^10.0.10",
-    "react-transition-group": "^4.2.2",
-    "redux": "^4.0.4",
-    "redux-actions": "^2.6.5",
-    "redux-thunk": "^2.3.0"
+    "@drizzle/react-plugin": "^1.5.3",
+    "@drizzle/store": "^1.5.3",
+    "classnames": "^2.5.1",
+    "moment": "^2.31.0",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-ga": "^2.7.0",
+    "react-redux": "^7.2.9",
+    "react-router-dom": "^5.3.4",
+    "react-scripts": "5.0.1",
+    "react-svg": "^10.0.26",
+    "react-transition-group": "^4.4.5",
+    "redux": "^4.2.1",
+    "sass": "^1.109.0"
   },
-  "devDependencies": {},
+  "devDependencies": {
+    "node-polyfill-webpack-plugin": "^4.1.0",
+    "react-app-rewired": "^2.2.1",
+    "webpack": "^5.114.5"
+  },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "react-app-rewired start",
+    "build": "react-app-rewired build",
     "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "assets:install": "bash ../scripts/install-ui-assets.sh sponsor-dapp-v2"
   },
   "browserslist": {
     "production": [
@@ -39,5 +41,25 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "resolutions": {
+    "**/css-minimizer-webpack-plugin/serialize-javascript": "7.1.7",
+    "**/eth-lib/ws": "7.5.16",
+    "**/ethjs-unit/bn.js": "4.12.5",
+    "**/jsonpath/underscore": "1.13.9",
+    "**/number-to-bn/bn.js": "4.12.5",
+    "**/request/form-data": "2.5.7",
+    "**/rollup-plugin-terser/serialize-javascript": "7.1.7",
+    "**/sockjs/websocket-driver": "0.8.3",
+    "**/swarm-js/tar": "8.2.3",
+    "**/webpack-dev-server/webpack-dev-middleware": "7.4.6",
+    "elliptic": "6.6.1",
+    "ethereumjs-abi": "0.6.8"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "eslintConfig": {
+    "extends": "react-app"
   }
 }

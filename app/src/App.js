@@ -1,16 +1,13 @@
 import React from 'react';
-import logo from './logo.svg';
 import './App.scss';
 
 import {
     BrowserRouter as Router,
-    Switch,
-    Route,
-    Link
+    Switch
 } from "react-router-dom";
 
-import * as Fortmatic from 'fortmatic'
-import * as Web3 from 'web3'
+import Fortmatic from 'fortmatic'
+import Web3 from 'web3'
 
 import TheHeader from "./components/organisms/TheHeader";
 import Home from './components/pages/Home';

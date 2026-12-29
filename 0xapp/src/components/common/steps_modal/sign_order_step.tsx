@@ -8,6 +8,7 @@ import { InsufficientTokenBalanceException } from '../../../exceptions/insuffici
 import { SignatureFailedException } from '../../../exceptions/signature_failed_exception';
 import { createSignedOrder, submitLimitOrder } from '../../../store/actions';
 import { getEstimatedTxTimeMs, getStepsModalCurrentStep } from '../../../store/selectors';
+import { asError } from '../../../util/as_error';
 import { tokenSymbolToDisplayString } from '../../../util/tokens';
 import { OrderSide, StepBuySellLimitOrder, StoreState } from '../../../util/types';
 
@@ -77,7 +78,8 @@ class SignOrderStep extends React.Component<Props, State> {
             onLoading();
             await this.props.submitLimitOrder(signedOrder, amount, side);
             onDone();
-        } catch (error) {
+        } catch (reason) {
+            const error = asError(reason);
             let errorException = error;
             if (error.message.toLowerCase() === INSUFFICIENT_MAKER_BALANCE_ERR.toLowerCase()) {
                 // Maker balance not enough
@@ -87,7 +89,7 @@ class SignOrderStep extends React.Component<Props, State> {
                 errorException = new InsufficientFeeBalanceException();
             } else if (error.message.toString().includes(SIGNATURE_ERR)) {
                 // User denied signature
-                errorException = new SignatureFailedException(error);
+                errorException = new SignatureFailedException(error.message);
             }
 
             const errorMsg = errorException.message;
@@ -108,16 +110,13 @@ const mapStateToProps = (state: StoreState): StateProps => {
     };
 };
 
-const SignOrderStepContainer = connect(
-    mapStateToProps,
-    (dispatch: any) => {
-        return {
-            submitLimitOrder: (signedOrder: SignedOrder, amount: BigNumber, side: OrderSide) =>
-                dispatch(submitLimitOrder(signedOrder, amount, side)),
-            createSignedOrder: (amount: BigNumber, price: BigNumber, side: OrderSide) =>
-                dispatch(createSignedOrder(amount, price, side)),
-        };
-    },
-)(SignOrderStep);
+const SignOrderStepContainer = connect(mapStateToProps, (dispatch: any) => {
+    return {
+        submitLimitOrder: (signedOrder: SignedOrder, amount: BigNumber, side: OrderSide) =>
+            dispatch(submitLimitOrder(signedOrder, amount, side)),
+        createSignedOrder: (amount: BigNumber, price: BigNumber, side: OrderSide) =>
+            dispatch(createSignedOrder(amount, price, side)),
+    };
+})(SignOrderStep);
 
 export { SignOrderStep, SignOrderStepContainer };

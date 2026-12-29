@@ -264,6 +264,13 @@ class WethModal extends React.Component<Props, State> {
         const selectedWethStr = tokenAmountInUnits(selectedWeth, ETH_DECIMALS, UI_DECIMALS_DISPLAYED_ON_STEP_MODALS);
         const selectedEthStr = tokenAmountInUnits(selectedEth, ETH_DECIMALS, UI_DECIMALS_DISPLAYED_ON_STEP_MODALS);
         const totalEthStr = tokenAmountInUnits(totalEth, ETH_DECIMALS);
+        const sliderStyle: React.CSSProperties & Record<'--min' | '--max' | '--val' | '--color', string> = {
+            '--min': '0',
+            '--max': totalEthStr,
+            '--val': selectedWethStr,
+            '--color': 'red',
+            color: 'var(--color)',
+        };
         const isInsufficientEth = selectedEth.isLessThan(minEth);
         const isDisabled = wethBalance.isEqualTo(selectedWeth) || isSubmitting || isInsufficientEth;
 
@@ -334,13 +341,7 @@ class WethModal extends React.Component<Props, State> {
                     min="0"
                     onChange={this._updateSelectedWeth}
                     step="0.01"
-                    style={{
-                        '--min': '0',
-                        '--max': totalEthStr,
-                        '--val': selectedWethStr,
-                        '--color': 'red',
-                        color: 'var(--color)',
-                    }}
+                    style={sliderStyle}
                     type="range"
                     value={selectedWethStr}
                 />

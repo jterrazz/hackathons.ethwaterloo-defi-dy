@@ -99,7 +99,7 @@ describe('WalletBalance', () => {
         expect(result).toContain(resultExpected1);
         expect(result).toContain(resultExpected2);
     });
-    it('should display quote and base balances', async done => {
+    it('should display quote and base balances', done => {
         // given
         const baseToken = tokenFactory.build();
         const quoteToken = tokenFactory.build();

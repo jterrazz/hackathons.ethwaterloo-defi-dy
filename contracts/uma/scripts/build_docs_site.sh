@@ -70,5 +70,5 @@ node $START_DIR/scripts/gen-nav.js $START_DIR/modules/tutorials/pages Tutorials 
 node $START_DIR/scripts/gen-nav.js $START_DIR/modules/explainers/pages Explainers > $START_DIR/modules/explainers/nav.adoc
 
 md_to_adoc $START_DIR/documentation/index.md $START_DIR/modules/ROOT/pages/index.adoc
-$(npm bin)/antora playbook.yml
+"$(npm root)/.bin"/antora playbook.yml
 

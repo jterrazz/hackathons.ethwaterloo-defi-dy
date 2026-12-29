@@ -2,7 +2,6 @@ import React, {useState, useEffect} from 'react'
 import AssetRowHeader from "../molecules/AssetRowHeader";	
 import AssetRow from "../molecules/AssetRow";
 import TokenizedDerivative from '../../contracts/TokenizedDerivative'
-import { VictoryChart, VictoryLine, VictoryTheme } from 'victory';
 import Chart from "react-apexcharts";
 
 let tmp = false

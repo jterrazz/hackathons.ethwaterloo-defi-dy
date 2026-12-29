@@ -102,7 +102,7 @@ const ModalTextClickable = styled.span`
     text-decoration: underline;
 `;
 
-const ModalStatusText = styled.p`
+const ModalStatusText: React.ComponentType = styled.p`
     color: ${props => props.theme.componentsTheme.textLighter};
     font-size: 14px;
     font-weight: 500;

@@ -10,6 +10,7 @@ import { getGasEstimationInfoAsync } from '../../services/gas_price_estimation';
 import { LocalStorage } from '../../services/local_storage';
 import { tokensToTokenBalances, tokenToTokenBalance } from '../../services/tokens';
 import { isMetamaskInstalled } from '../../services/web3_wrapper';
+import { asError } from '../../util/as_error';
 import { getKnownTokens, isWeth } from '../../util/known_tokens';
 import { getLogger } from '../../util/logger';
 import { buildOrderFilledNotification } from '../../util/notifications';
@@ -485,7 +486,8 @@ export const createSignedCollectibleOrder: ThunkCreator = (
 
             const provider = new MetamaskSubprovider(web3Wrapper.getProvider());
             return signatureUtils.ecSignOrderAsync(provider, order, ethAccount);
-        } catch (error) {
+        } catch (reason) {
+            const error = asError(reason);
             throw new SignedOrderException(error.message);
         }
     };
