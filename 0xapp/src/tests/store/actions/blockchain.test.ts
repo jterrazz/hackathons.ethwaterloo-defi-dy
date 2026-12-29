@@ -6,9 +6,9 @@ import { toggleTokenLock, updateWethBalance } from '../../../store/blockchain/ac
 import { addressFactory, tokenFactory } from '../../../util/test-utils';
 
 const web3Wrapper = {
-    awaitTransactionSuccessAsync: jest.fn().mockResolvedValue(''),
-    getBalanceInWeiAsync: jest.fn().mockResolvedValue(new BigNumber(0)),
-    getNetworkIdAsync: jest.fn().mockResolvedValue(50),
+    awaitTransactionSuccessAsync: async () => '',
+    getBalanceInWeiAsync: async () => new BigNumber(0),
+    getNetworkIdAsync: async () => 50,
 };
 
 const contractWrappers = {
@@ -23,8 +23,8 @@ const contractWrappers = {
 
 const mockStore = configureMockStore([
     thunk.withExtraArgument({
-        getWeb3Wrapper: jest.fn().mockResolvedValue(web3Wrapper),
-        getContractWrappers: jest.fn().mockResolvedValue(contractWrappers),
+        getWeb3Wrapper: async () => web3Wrapper,
+        getContractWrappers: async () => contractWrappers,
     }),
 ]);
 
@@ -39,6 +39,7 @@ describe('blockchain actions', () => {
             const store = mockStore({
                 blockchain: {
                     ethAccount,
+                    tokenBalances: [{ token, balance: new BigNumber(1), isUnlocked: true }],
                     gasInfo: {
                         gasPriceInWei: new BigNumber(1),
                     },

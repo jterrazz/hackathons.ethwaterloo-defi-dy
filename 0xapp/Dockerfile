@@ -1,15 +1,15 @@
-FROM  node:11-alpine as yarn-install
+FROM  node:24-alpine as yarn-install
 WORKDIR /app
 COPY package.json yarn.lock ./
 RUN apk update && \
     apk upgrade && \
-    apk add --no-cache --virtual build-dependencies bash git openssh python make g++ && \
-    yarn --no-cache && \
+    apk add --no-cache --virtual build-dependencies bash git openssh python3 make g++ && \
+    yarn install --frozen-lockfile --non-interactive && \
     apk del build-dependencies && \
     yarn cache clean
 
 # Stage 1
-FROM  node:11-alpine as react-build
+FROM  node:24-alpine as react-build
 WORKDIR /app
 COPY --from=yarn-install /app/node_modules /app/node_modules
 COPY . .

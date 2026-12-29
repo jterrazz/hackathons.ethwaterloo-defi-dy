@@ -4,18 +4,42 @@ Derivatives of Defi protocols made for the ETHWaterloo hackathon in 36 hours.
 
 > Hey there – I’m Jean-Baptiste, just another developer doing weird things with code. All my projects live on [jterrazz.com](https://jterrazz.com) – complete with backstories and lessons learned. Feel free to poke around – you might just find something useful!
 
-### Main app
+## Rebuild the demo locally
+
+Use Node.js 24 and Yarn Classic 1.22.22. Each directory owns its lockfile.
+This is a historical demo. The original networks and wallet integrations are
+obsolete, and the dependency tree still has advisories. Use an isolated checkout
+without accounts, private keys or funds.
 
 ```bash
-yarn start
+export CI=true GENERATE_SOURCEMAP=false
+for dir in . app 0xapp contracts/tokensale contracts/uma contracts/uma/sponsor-dapp-v2 contracts/uma/voter-dapp
+do
+  (cd "$dir" && yarn install --frozen-lockfile --ignore-scripts) || exit 1
+done
+(cd app && yarn build && yarn test --watchAll=false --runInBand)
+(cd 0xapp && yarn lint && REACT_APP_NETWORK_ID=50 yarn build && yarn test --watchAll=false --runInBand)
 ```
 
-### 0x app
+The two UMA interfaces import contract artifacts and assets omitted from the
+original checkout. The compile scripts use the locked Solidity 0.5.8 compiler
+without a provider. The asset command needs Git and network access. It only
+fills missing public files and Sass modules from the matching revision of
+UMA Protocol and preserves local edits.
 
 ```bash
-# Start with
-REACT_APP_RELAYER_URL='https://api.openrelay.xyz/v2/' REACT_APP_NETWORK_ID=3 yarn start
+(cd contracts/uma && yarn compile:tokensale && yarn compile:local)
+for dir in contracts/uma/sponsor-dapp-v2 contracts/uma/voter-dapp
+do
+  (cd "$dir" && yarn assets:install && yarn build && yarn test --watchAll=false --runInBand) || exit 1
+done
 ```
+
+UMA uses the unbundled Ganache Core and CLI from the Ganache 7.9.2 release
+so that Yarn can update their transitive dependencies.
+
+These checks do not deploy contracts or validate live transactions. The archival
+release scripts and documentation generator are outside this local build.
 
 ## They talk about us
 

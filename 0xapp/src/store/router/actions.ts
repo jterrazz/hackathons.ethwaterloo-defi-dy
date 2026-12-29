@@ -88,12 +88,8 @@ export const setCollectiblesListSortType = (sortType: CollectibleSortType | null
         const state = getState();
         const searchObject = {
             ...queryString.parse(state.router.location.search),
-            sort: sortType,
+            sort: sortType ?? undefined,
         };
-
-        if (sortType === null) {
-            delete searchObject.sort;
-        }
 
         dispatch(
             replace({
@@ -109,12 +105,8 @@ export const setCollectiblesListFilterType = (filterType: CollectibleFilterType 
         const state = getState();
         const searchObject = {
             ...queryString.parse(state.router.location.search),
-            filter: filterType,
+            filter: filterType ?? undefined,
         };
-
-        if (filterType === null) {
-            delete searchObject.filter;
-        }
 
         dispatch(
             replace({

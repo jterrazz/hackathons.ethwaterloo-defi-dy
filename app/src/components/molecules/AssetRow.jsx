@@ -1,18 +1,18 @@
 import React from 'react'	
 
-export default function AssetRow(props) {	
-    function buyToken() {	
-        const tokenDecimals = props.web3.utils.toBN(17);	
-        const tokenAmountToTransfer = props.web3.utils.toBN(1);	
-        const calculatedTransferValue = props.web3.utils.toHex(tokenAmountToTransfer.mul(props.web3.utils.toBN(10).pow(tokenDecimals)));	
+export function buyToken(props) {
+    const tokenDecimals = props.web3.utils.toBN(17);
+    const tokenAmountToTransfer = props.web3.utils.toBN(1);
+    const calculatedTransferValue = props.web3.utils.toHex(tokenAmountToTransfer.mul(props.web3.utils.toBN(10).pow(tokenDecimals)));
 
-        props.web3.eth.sendTransaction({	
-            from: '0x0000000000000000000000000000000000000000',	
-            to: '0x5C7ee826353AfedBfD22853Af2118D42295c7c4f',	
-            value: calculatedTransferValue	
-        });	
-    }	
+    props.web3.eth.sendTransaction({
+        from: '0x0000000000000000000000000000000000000000',
+        to: '0x5C7ee826353AfedBfD22853Af2118D42295c7c4f',
+        value: calculatedTransferValue
+    });
+}
 
+export default function AssetRow(props) {
     return (	
         <div className="row bg-white text-left shadow">
             <div className="col col-1 p-3 font-weight-bold text-center">

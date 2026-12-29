@@ -5,15 +5,15 @@ import { addressFactory, collectibleFactory } from '../../util/test-utils';
 
 describe('CollectibleMetadataGateway', () => {
     const mockedRelayer: any = {
-        getSellCollectibleOrdersAsync: jest.fn().mockResolvedValue([]),
+        getSellCollectibleOrdersAsync: jest.fn(),
     };
     const mockedSource: any = {
         fetchAllUserCollectiblesAsync: jest.fn(),
         fetchCollectiblesAsync: jest.fn(),
     };
 
-    afterEach(() => {
-        jest.resetAllMocks();
+    beforeEach(() => {
+        mockedRelayer.getSellCollectibleOrdersAsync.mockResolvedValue([]);
     });
 
     it('User has collectibles, none of them for sale, no other user has collectibles for sell', async () => {

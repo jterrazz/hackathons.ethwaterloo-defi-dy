@@ -1,8 +1,7 @@
-const proxy = require('http-proxy-middleware')
-
-const context = '/api'
+const { createProxyMiddleware } = require('http-proxy-middleware')
 
 const options = {
+  pathFilter: '/api',
   // By default, this is configured to proxy http://localhost:3000/api requests
   // to a running instance in localhost:3000, unless
   // process.env.LAUNCH_KIT_BACKEND_URL specify another thing (restart
@@ -17,6 +16,6 @@ const options = {
   changeOrigin: true
 }
 
-const apiProxy = proxy(context, options)
+const apiProxy = createProxyMiddleware(options)
 
 module.exports = (app) => { app.use(apiProxy) }

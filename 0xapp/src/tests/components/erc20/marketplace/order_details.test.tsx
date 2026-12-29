@@ -101,6 +101,8 @@ describe('OrderDetails', () => {
 
         const sellOrder1 = {
             rawOrder: signedOrder1,
+            makerFillableAmountInTakerAsset: signedOrder1.takerAssetAmount,
+            remainingTakerAssetFillAmount: signedOrder1.takerAssetAmount,
             side: OrderSide.Sell,
             size: unitsInTokenAmount('5', 18),
             filled: new BigNumber(0),
@@ -109,6 +111,8 @@ describe('OrderDetails', () => {
         };
         const sellOrder2 = {
             rawOrder: signedOrder2,
+            makerFillableAmountInTakerAsset: signedOrder2.takerAssetAmount,
+            remainingTakerAssetFillAmount: signedOrder2.takerAssetAmount,
             side: OrderSide.Sell,
             size: unitsInTokenAmount('5', 18),
             filled: new BigNumber(0),
@@ -183,6 +187,8 @@ describe('OrderDetails', () => {
 
         const sellOrder1 = {
             rawOrder: signedOrder1,
+            makerFillableAmountInTakerAsset: signedOrder1.takerAssetAmount,
+            remainingTakerAssetFillAmount: signedOrder1.takerAssetAmount,
             side: OrderSide.Sell,
             size: unitsInTokenAmount('10', 18),
             filled: new BigNumber(0),
@@ -191,6 +197,8 @@ describe('OrderDetails', () => {
         };
         const sellOrder2 = {
             rawOrder: signedOrder2,
+            makerFillableAmountInTakerAsset: signedOrder2.takerAssetAmount,
+            remainingTakerAssetFillAmount: signedOrder2.takerAssetAmount,
             side: OrderSide.Sell,
             size: unitsInTokenAmount('3', 18),
             filled: new BigNumber(0),
@@ -263,6 +271,8 @@ describe('OrderDetails', () => {
 
         const sellOrder1 = {
             rawOrder: signedOrder1,
+            makerFillableAmountInTakerAsset: signedOrder1.takerAssetAmount,
+            remainingTakerAssetFillAmount: signedOrder1.takerAssetAmount,
             side: OrderSide.Sell,
             size: unitsInTokenAmount('10', 18),
             filled: new BigNumber(0),
@@ -271,6 +281,8 @@ describe('OrderDetails', () => {
         };
         const sellOrder2 = {
             rawOrder: signedOrder2,
+            makerFillableAmountInTakerAsset: signedOrder2.takerAssetAmount,
+            remainingTakerAssetFillAmount: signedOrder2.takerAssetAmount,
             side: OrderSide.Sell,
             size: unitsInTokenAmount('1', 18),
             filled: new BigNumber(0),

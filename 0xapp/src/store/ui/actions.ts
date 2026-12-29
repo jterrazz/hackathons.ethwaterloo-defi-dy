@@ -5,6 +5,7 @@ import { COLLECTIBLE_ADDRESS } from '../../common/constants';
 import { InsufficientOrdersAmountException } from '../../exceptions/insufficient_orders_amount_exception';
 import { InsufficientTokenBalanceException } from '../../exceptions/insufficient_token_balance_exception';
 import { SignedOrderException } from '../../exceptions/signed_order_exception';
+import { asError } from '../../util/as_error';
 import { isWeth } from '../../util/known_tokens';
 import { buildLimitOrder, buildMarketOrders, isDutchAuction } from '../../util/orders';
 import {
@@ -291,7 +292,8 @@ export const createSignedOrder: ThunkCreator = (amount: BigNumber, price: BigNum
 
             const provider = new MetamaskSubprovider(web3Wrapper.getProvider());
             return signatureUtils.ecSignOrderAsync(provider, order, ethAccount);
-        } catch (error) {
+        } catch (reason) {
+            const error = asError(reason);
             throw new SignedOrderException(error.message);
         }
     };

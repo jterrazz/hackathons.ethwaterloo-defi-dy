@@ -3,6 +3,7 @@ import { createAction, createAsyncAction } from 'typesafe-actions';
 
 import { ZERO_ADDRESS } from '../../common/constants';
 import { cancelSignedOrder } from '../../services/orders';
+import { asError } from '../../util/as_error';
 import { getLogger } from '../../util/logger';
 import { isDutchAuction } from '../../util/orders';
 import { getTransactionOptions } from '../../util/transactions';
@@ -36,7 +37,8 @@ export const getAllCollectibles: ThunkCreator = () => {
             const collectiblesMetadataGateway = getCollectiblesMetadataGateway();
             const collectibles = await collectiblesMetadataGateway.fetchAllCollectibles(ethAccount);
             dispatch(fetchAllCollectiblesAsync.success({ collectibles }));
-        } catch (err) {
+        } catch (reason) {
+            const err = asError(reason);
             logger.error('There was a problem fetching the collectibles', err);
             dispatch(fetchAllCollectiblesAsync.failure(err));
         }

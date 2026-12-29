@@ -22,6 +22,7 @@ import {
     updateWethBalance,
 } from '../../../store/actions';
 import { getEstimatedTxTimeMs, getEthBalance, getStepsModalCurrentStep } from '../../../store/selectors';
+import { asError } from '../../../util/as_error';
 import { getKnownTokens } from '../../../util/known_tokens';
 import { sleep } from '../../../util/sleep';
 import { tokenAmountInUnits, tokenAmountInUnitsToBigNumber } from '../../../util/tokens';
@@ -124,7 +125,8 @@ class WrapEthStep extends React.Component<Props, State> {
             onDone();
             await sleep(STEP_MODAL_DONE_STATUS_VISIBILITY_TIME);
             advanceStep();
-        } catch (err) {
+        } catch (reason) {
+            const err = asError(reason);
             let exception = err;
             let errorCaption = UNEXPECTED_ERROR;
             if (err.toString().includes(USER_DENIED_TRANSACTION_SIGNATURE_ERR)) {
@@ -162,20 +164,17 @@ const mapStateToProps = (state: StoreState): StateProps => {
     };
 };
 
-const WrapEthStepContainer = connect(
-    mapStateToProps,
-    (dispatch: any) => {
-        return {
-            updateWeth: (newWethBalance: BigNumber) => dispatch(updateWethBalance(newWethBalance)),
-            updateTokenBalances: (txHash: string) => dispatch(updateTokenBalances(txHash)),
-            advanceStep: () => dispatch(stepsModalAdvanceStep()),
-            convertBalanceState: {
-                request: () => dispatch(convertBalanceStateAsync.request()),
-                success: () => dispatch(convertBalanceStateAsync.success()),
-                failure: () => dispatch(convertBalanceStateAsync.failure()),
-            },
-        };
-    },
-)(WrapEthStep);
+const WrapEthStepContainer = connect(mapStateToProps, (dispatch: any) => {
+    return {
+        updateWeth: (newWethBalance: BigNumber) => dispatch(updateWethBalance(newWethBalance)),
+        updateTokenBalances: (txHash: string) => dispatch(updateTokenBalances(txHash)),
+        advanceStep: () => dispatch(stepsModalAdvanceStep()),
+        convertBalanceState: {
+            request: () => dispatch(convertBalanceStateAsync.request()),
+            success: () => dispatch(convertBalanceStateAsync.success()),
+            failure: () => dispatch(convertBalanceStateAsync.failure()),
+        },
+    };
+})(WrapEthStep);
 
 export { WrapEthStep, WrapEthStepContainer };

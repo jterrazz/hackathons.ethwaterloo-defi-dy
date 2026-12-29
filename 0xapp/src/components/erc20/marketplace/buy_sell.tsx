@@ -7,6 +7,7 @@ import { initWallet, startBuySellLimitSteps, startBuySellMarketSteps } from '../
 import { fetchTakerAndMakerFee } from '../../../store/relayer/actions';
 import { getCurrencyPair, getOrderPriceSelected, getWeb3State } from '../../../store/selectors';
 import { themeDimensions } from '../../../themes/commons';
+import { asError } from '../../../util/as_error';
 import { getKnownTokens } from '../../../util/known_tokens';
 import { tokenSymbolToDisplayString } from '../../../util/tokens';
 import {
@@ -323,7 +324,8 @@ class BuySell extends React.Component<Props, State> {
         } else {
             try {
                 await this.props.onSubmitMarketOrder(makerAmount, orderSide, takerFee);
-            } catch (error) {
+            } catch (reason) {
+                const error = asError(reason);
                 this.setState(
                     {
                         error: {
@@ -396,9 +398,6 @@ const mapDispatchToProps = (dispatch: any): DispatchProps => {
     };
 };
 
-const BuySellContainer = connect(
-    mapStateToProps,
-    mapDispatchToProps,
-)(BuySell);
+const BuySellContainer = connect(mapStateToProps, mapDispatchToProps)(BuySell);
 
 export { BuySell, BuySellContainer };

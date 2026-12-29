@@ -1,3 +1,3 @@
 const globalConfig = require("../common/globalTruffleConfig.js");
 
-module.exports = globalConfig;
+module.exports = { ...globalConfig, plugins: ["solidity-coverage"] };

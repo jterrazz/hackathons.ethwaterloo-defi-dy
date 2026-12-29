@@ -12,8 +12,8 @@ check_deployment() {
     rm -rf build
 
     # Make sure the contracts are compiled and the registry is applied.
-    $(npm bin)/truffle compile
-    $(npm bin)/apply-registry
+    "$(npm root)/.bin"/truffle compile
+    "$(npm root)/.bin"/apply-registry
 
     # $2 is network_id
     local fname=networks/$2.json
@@ -21,7 +21,7 @@ check_deployment() {
     if [ -e $fname ]
     then
         echo "Checking ${network_name} deployment stored in ${fname}."
-        $(npm bin)/truffle exec ./scripts/CheckDeploymentValidity.js --network $network_name
+        "$(npm root)/.bin"/truffle exec ./scripts/CheckDeploymentValidity.js --network $network_name
     else
         echo "No ${network_name} deployment to verify."
         exit 1
@@ -33,13 +33,13 @@ run_tests() {
     cd $1
 
     # Test migration
-    $(npm bin)/truffle migrate --reset --network ci
+    "$(npm root)/.bin"/truffle migrate --reset --network ci
 
     # Check the ci deployment.
     check_deployment ./ 1234 ci
 
     # Run standard truffle tests
-    $(npm bin)/truffle test --network ci
+    "$(npm root)/.bin"/truffle test --network ci
 }
 
 # Run tests for core.

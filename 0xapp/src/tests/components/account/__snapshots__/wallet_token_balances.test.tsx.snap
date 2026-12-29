@@ -2,84 +2,84 @@
 
 exports[`WalletTokenBalances should properly show locked and unlocked tokens 1`] = `
 <div
-  className="sc-bwzfXH cfOWoU sc-bdVaJa fJeBhq"
+  className="sc-aXZVg kyprGE sc-gEvEer eNTqkq"
 >
   <div
-    className="sc-htpNat fMPtTX"
+    className="sc-eqUAAy fSFEGo"
   >
     <h1
-      className="sc-bxivhb DvYdZ"
+      className="sc-fqkvVR iiJPRs"
     >
       Token Balances
     </h1>
   </div>
   <div
-    className="sc-ifAKCX jlvJWy"
+    className="sc-dcJsrY lmSRhU"
   >
     <table
-      className="sc-iwsKbI fpIGxU"
+      className="sc-dhKdcB jxZjIk"
     >
       <thead
-        className="sc-gZMcBi bfoAHF"
+        className="sc-kpDqfm gAumTx"
       >
         <tr
-          className="sc-VigVT fIhGog"
+          className="sc-jlZhew"
         >
           <th
-            className="sc-jTzLTM sc-kGXeez bWGQEj"
+            className="sc-cwHptR sc-gFqAkR jgccKX cKcFEe"
           >
             Token
           </th>
           <th
-            className="sc-jTzLTM sc-kGXeez bWGQEj"
+            className="sc-cwHptR sc-gFqAkR jgccKX cKcFEe"
           />
           <th
-            className="sc-jTzLTM sc-kGXeez gLdvqw"
+            className="sc-cwHptR sc-gFqAkR imLQWA cKcFEe"
           >
             Available Qty.
           </th>
           <th
-            className="sc-jTzLTM sc-kGXeez gLdvqw"
+            className="sc-cwHptR sc-gFqAkR imLQWA cKcFEe"
           >
             Price (USD)
           </th>
           <th
-            className="sc-jTzLTM sc-kGXeez gLdvqw"
+            className="sc-cwHptR sc-gFqAkR imLQWA cKcFEe"
           >
             % Change
           </th>
           <th
-            className="sc-jTzLTM sc-kgoBCf bLDfeg"
+            className="sc-cwHptR sc-fPXMVe kA-Dcqr gNqaZC"
           >
             Locked?
           </th>
         </tr>
       </thead>
       <tbody
-        className="sc-hMqMXs eaTBaG"
+        className="sc-fHjqPf jSCIcN"
       >
         <tr
-          className="sc-VigVT fIhGog"
+          className="sc-jlZhew"
         >
           <td
-            className="sc-fjdhpX sc-kpOJdX cMhLVX"
+            className="sc-jEACwC sc-ikkxIA gTrWPp dxXyEN"
           >
             <div
-              className="sc-dxgOiQ kjzMiM sc-EHOje dcpbFX"
+              className="sc-iGgWBj gUATkT sc-dAbbOL imdKyO"
               color="white"
             >
               <label
-                className="sc-bZQynM dstZeq"
+                className="sc-gsFSXq fEmltJ"
               >
                 WETH
               </label>
             </div>
           </td>
           <td
-            className="sc-fjdhpX sc-ckVGcZ dzaBDi"
+            className="sc-jEACwC sc-feUZmu YUmyV hzcYde"
           >
             <span
-              className="sc-eNQAEJ cOvcCf"
+              className="sc-hzhJZQ hqxklH"
             >
               ETH Total
             </span>
@@ -87,25 +87,25 @@ exports[`WalletTokenBalances should properly show locked and unlocked tokens 1`]
              (ETH + wETH)
           </td>
           <td
-            className="sc-fjdhpX jsMPdn"
+            className="sc-jEACwC iAUuOv"
           >
             0.00
           </td>
           <td
-            className="sc-fjdhpX jsMPdn"
+            className="sc-jEACwC iAUuOv"
           >
             -
           </td>
           <td
-            className="sc-fjdhpX jsMPdn"
+            className="sc-jEACwC iAUuOv"
           >
             -
           </td>
           <td
-            className="sc-fjdhpX sc-jKJlTe gXnDqt"
+            className="sc-jEACwC sc-fUnMCh gLQSSV cItWDP"
           >
             <span
-              className="sc-kEYyzF gCLQrS"
+              className="sc-hmdomO gwkHzU"
               onClick={[Function]}
             >
               <svg
@@ -125,27 +125,27 @@ exports[`WalletTokenBalances should properly show locked and unlocked tokens 1`]
           </td>
         </tr>
         <tr
-          className="sc-VigVT fIhGog"
+          className="sc-jlZhew"
         >
           <td
-            className="sc-fjdhpX sc-kpOJdX cMhLVX"
+            className="sc-jEACwC sc-ikkxIA gTrWPp dxXyEN"
           >
             <div
-              className="sc-dxgOiQ kjzMiM sc-EHOje dcpbFX"
+              className="sc-iGgWBj gUATkT sc-dAbbOL imdKyO"
               color="white"
             >
               <label
-                className="sc-bZQynM dstZeq"
+                className="sc-gsFSXq fEmltJ"
               >
                 MOCK1
               </label>
             </div>
           </td>
           <td
-            className="sc-fjdhpX sc-ckVGcZ dzaBDi"
+            className="sc-jEACwC sc-feUZmu YUmyV hzcYde"
           >
             <span
-              className="sc-eNQAEJ cOvcCf"
+              className="sc-hzhJZQ hqxklH"
             >
               MOCK1
             </span>
@@ -153,25 +153,25 @@ exports[`WalletTokenBalances should properly show locked and unlocked tokens 1`]
             - MOCK1
           </td>
           <td
-            className="sc-fjdhpX iVqJl"
+            className="sc-jEACwC deyUMC"
           >
             0.00
           </td>
           <td
-            className="sc-fjdhpX iVqJl"
+            className="sc-jEACwC deyUMC"
           >
             -
           </td>
           <td
-            className="sc-fjdhpX iVqJl"
+            className="sc-jEACwC deyUMC"
           >
             -
           </td>
           <td
-            className="sc-fjdhpX sc-jKJlTe gXnDqt"
+            className="sc-jEACwC sc-fUnMCh gLQSSV cItWDP"
           >
             <span
-              className="sc-kEYyzF gCLQrS"
+              className="sc-hmdomO gwkHzU"
               onClick={[Function]}
             >
               <svg
@@ -191,27 +191,27 @@ exports[`WalletTokenBalances should properly show locked and unlocked tokens 1`]
           </td>
         </tr>
         <tr
-          className="sc-VigVT fIhGog"
+          className="sc-jlZhew"
         >
           <td
-            className="sc-fjdhpX sc-kpOJdX cMhLVX"
+            className="sc-jEACwC sc-ikkxIA gTrWPp dxXyEN"
           >
             <div
-              className="sc-dxgOiQ kjzMiM sc-EHOje dcpbFX"
+              className="sc-iGgWBj gUATkT sc-dAbbOL imdKyO"
               color="white"
             >
               <label
-                className="sc-bZQynM dstZeq"
+                className="sc-gsFSXq fEmltJ"
               >
                 MOCK2
               </label>
             </div>
           </td>
           <td
-            className="sc-fjdhpX sc-ckVGcZ dzaBDi"
+            className="sc-jEACwC sc-feUZmu YUmyV hzcYde"
           >
             <span
-              className="sc-eNQAEJ cOvcCf"
+              className="sc-hzhJZQ hqxklH"
             >
               MOCK2
             </span>
@@ -219,25 +219,25 @@ exports[`WalletTokenBalances should properly show locked and unlocked tokens 1`]
             - MOCK2
           </td>
           <td
-            className="sc-fjdhpX iVqJl"
+            className="sc-jEACwC deyUMC"
           >
             0.00
           </td>
           <td
-            className="sc-fjdhpX iVqJl"
+            className="sc-jEACwC deyUMC"
           >
             -
           </td>
           <td
-            className="sc-fjdhpX iVqJl"
+            className="sc-jEACwC deyUMC"
           >
             -
           </td>
           <td
-            className="sc-fjdhpX sc-jKJlTe gXnDqt"
+            className="sc-jEACwC sc-fUnMCh gLQSSV cItWDP"
           >
             <span
-              className="sc-kEYyzF gCLQrS"
+              className="sc-hmdomO gwkHzU"
               onClick={[Function]}
             >
               <svg
@@ -257,27 +257,27 @@ exports[`WalletTokenBalances should properly show locked and unlocked tokens 1`]
           </td>
         </tr>
         <tr
-          className="sc-VigVT fIhGog"
+          className="sc-jlZhew"
         >
           <td
-            className="sc-fjdhpX sc-kpOJdX cMhLVX"
+            className="sc-jEACwC sc-ikkxIA gTrWPp dxXyEN"
           >
             <div
-              className="sc-dxgOiQ kjzMiM sc-EHOje dcpbFX"
+              className="sc-iGgWBj gUATkT sc-dAbbOL imdKyO"
               color="white"
             >
               <label
-                className="sc-bZQynM dstZeq"
+                className="sc-gsFSXq fEmltJ"
               >
                 MOCK3
               </label>
             </div>
           </td>
           <td
-            className="sc-fjdhpX sc-ckVGcZ dzaBDi"
+            className="sc-jEACwC sc-feUZmu YUmyV hzcYde"
           >
             <span
-              className="sc-eNQAEJ cOvcCf"
+              className="sc-hzhJZQ hqxklH"
             >
               MOCK3
             </span>
@@ -285,25 +285,25 @@ exports[`WalletTokenBalances should properly show locked and unlocked tokens 1`]
             - MOCK3
           </td>
           <td
-            className="sc-fjdhpX iVqJl"
+            className="sc-jEACwC deyUMC"
           >
             0.00
           </td>
           <td
-            className="sc-fjdhpX iVqJl"
+            className="sc-jEACwC deyUMC"
           >
             -
           </td>
           <td
-            className="sc-fjdhpX iVqJl"
+            className="sc-jEACwC deyUMC"
           >
             -
           </td>
           <td
-            className="sc-fjdhpX sc-jKJlTe gXnDqt"
+            className="sc-jEACwC sc-fUnMCh gLQSSV cItWDP"
           >
             <span
-              className="sc-kEYyzF gCLQrS"
+              className="sc-hmdomO gwkHzU"
               onClick={[Function]}
             >
               <svg

@@ -12,6 +12,7 @@ import {
     getUserOrdersAsUIOrders,
 } from '../../services/orders';
 import { getRelayer } from '../../services/relayer';
+import { asError } from '../../util/as_error';
 import { isWeth } from '../../util/known_tokens';
 import { getLogger } from '../../util/logger';
 import { buildLimitOrder, buildMarketOrders, sumTakerAssetFillableOrders } from '../../util/orders';
@@ -127,7 +128,8 @@ export const submitCollectibleOrder: ThunkCreator = (signedOrder: SignedOrder) =
             dispatch(getAllCollectibles());
             // TODO: Dispatch notification
             return submitResult;
-        } catch (error) {
+        } catch (reason) {
+            const error = asError(reason);
             throw new RelayerException(error.message);
         }
     };
@@ -156,7 +158,8 @@ export const submitLimitOrder: ThunkCreator = (signedOrder: SignedOrder, amount:
             );
 
             return submitResult;
-        } catch (error) {
+        } catch (reason) {
+            const error = asError(reason);
             throw new RelayerException(error.message);
         }
     };
