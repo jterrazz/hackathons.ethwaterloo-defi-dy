@@ -50,6 +50,13 @@ The `0xapp` tests use Jest 27 through Create React App. Babel compiles the
 DOM packages for this older runner. Jest maps the two entities subpaths used
 by parse5 to their published files because it cannot resolve package exports.
 
+The Truffle database uses GraphQL 15. Its schema, delegation and mock
+packages move together so they can use [GraphQL Tools utilities 12.1](https://github.com/advisories/GHSA-7mx3-vvmw-hjmv).
+PouchDB 9 uses Level 7 here so the native LevelDOWN driver loads on Apple
+silicon with install scripts disabled. Keep this demo offline. The old
+[server package](https://github.com/advisories/GHSA-mp6q-xf9x-fwf7) has no
+patched release compatible with Truffle.
+
 UMA uses the unbundled Ganache Core and CLI from the Ganache 7.9.2 release
 so that Yarn can update their transitive dependencies.
 

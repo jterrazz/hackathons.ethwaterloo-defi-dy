@@ -35,7 +35,7 @@
   },
   "jest": {
     "transformIgnorePatterns": [
-      "[/\\\\]node_modules[/\\\\](?!decode-uri-component-esm[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+      "[/\\\\]node_modules[/\\\\](?!(?:.+[/\\\\]node_modules[/\\\\])?(?:decode-uri-component-esm|@noble[/\\\\](?:curves|hashes))[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$",
       "^.+\\.module\\.(css|sass|scss)$"
     ]
   },

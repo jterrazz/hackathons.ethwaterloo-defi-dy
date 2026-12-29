@@ -31,7 +31,7 @@
     "@sendgrid/mail": "^6.5.5",
     "bignumber.js": "^8.1.1",
     "dotenv": "^6.2.0",
-    "eth-crypto": "^1.9.0",
+    "eth-crypto": "^4.1.0",
     "express": "^4.22.3",
     "ganache-cli": "npm:@ganache/cli@0.10.2",
     "gmail-send": "^1.8.14",
@@ -58,7 +58,6 @@
     "**/@truffle/hdwallet/secp256k1": "4.0.5",
     "**/@trufflesuite/uws-js-unofficial/ws": "8.23.4",
     "**/cheerio/parse5": "8.1.1",
-    "**/eth-crypto/secp256k1": "4.0.5",
     "**/eth-lib/ws": "7.5.16",
     "**/ethjs-unit/bn.js": "4.12.5",
     "**/execa/cross-spawn": "7.1.2",
@@ -84,7 +83,15 @@
     "lodash": "4.18.1",
     "underscore": "1.13.9",
     "**/decode-uri-component": "file:./compat/decode-uri",
-    "**/domutils": "file:./compat/dom"
+    "**/domutils": "file:./compat/dom",
+    "**/@graphql-tools/delegate": "12.3.6",
+    "**/@graphql-tools/schema": "10.1.5",
+    "**/@graphql-tools/mock": "9.1.18",
+    "**/@truffle/db/pouchdb": "9.0.0",
+    "**/@truffle/db/pouchdb-find": "9.0.0",
+    "**/@truffle/db/pouchdb-adapter-memory": "9.0.0",
+    "**/pouchdb/level": "7.0.1",
+    "**/eth-crypto/ethers/ws": "8.23.4"
   },
   "engines": {
     "node": ">=24"
