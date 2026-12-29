@@ -51,6 +51,13 @@ The `0xapp` tests use Jest 27 through Create React App. Babel compiles the
 DOM packages for this older runner. Jest maps the two entities subpaths used
 by parse5 to their published files because it cannot resolve package exports.
 
+The clients and the UMA tools use UUID 14. Babel also compiles its ES
+modules for Jest. In `0xapp`, [a small adapter](0xapp/compat/uuid/index.js)
+keeps the `uuid/v4` import used by the old 0x wrappers and the callable
+`uuid` export used by Blockstream. Both delegate to the published v4
+function. After installing `0xapp`, run `node --test compat/uuid.test.cjs`
+from this directory. Remove the adapter once all callers use named exports.
+
 The HTTP clients use the [Cypress fork of request](https://github.com/cypress-io/request)
 under the original module name. The four React apps share the local
 [development server adapter](compat/dev-server/index.cjs). React Scripts 5

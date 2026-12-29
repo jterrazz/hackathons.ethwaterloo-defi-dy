@@ -44,7 +44,7 @@
   },
   "jest": {
     "transformIgnorePatterns": [
-      "[/\\\\]node_modules[/\\\\](?!decode-uri-component-esm[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+      "[/\\\\]node_modules[/\\\\](?!(?:decode-uri-component-esm|uuid)[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$",
       "^.+\\.module\\.(css|sass|scss)$"
     ]
   },
@@ -68,7 +68,8 @@
     "**/request": "npm:@cypress/request@4.0.1",
     "**/css-what": "8.1.0",
     "**/jsdom/http-proxy-agent": "5.0.0",
-    "**/react-scripts/webpack-dev-server": "file:../../../compat/dev-server"
+    "**/react-scripts/webpack-dev-server": "file:../../../compat/dev-server",
+    "**/uuid": "14.0.3"
   },
   "engines": {
     "node": ">=24"

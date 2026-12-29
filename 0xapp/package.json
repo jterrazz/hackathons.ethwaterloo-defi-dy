@@ -67,7 +67,7 @@
             "!<rootDir>/src/assets/**"
         ],
         "transformIgnorePatterns": [
-            "[/\\\\]node_modules[/\\\\](?!(decode-uri-component-esm|css-what|domutils|domutils-esm|dom-serializer|domelementtype|domhandler|entities|parse5)[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+            "[/\\\\]node_modules[/\\\\](?!(decode-uri-component-esm|css-what|domutils|domutils-esm|dom-serializer|domelementtype|domhandler|entities|parse5|uuid-runtime)[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$",
             "^.+\\.module\\.(css|sass|scss)$"
         ],
         "moduleNameMapper": {
@@ -161,7 +161,8 @@
         "**/request-promise-native/tough-cookie": "5.1.2",
         "**/os-locale/mem": "8.1.1",
         "**/micromatch": "4.0.8",
-        "**/ganache-core/**/web3-bzz/got": "11.8.6"
+        "**/ganache-core/**/web3-bzz/got": "11.8.6",
+        "**/uuid": "file:./compat/uuid"
     },
     "engines": {
         "node": ">=24"
