@@ -51,6 +51,21 @@ The `0xapp` tests use Jest 27 through Create React App. Babel compiles the
 DOM packages for this older runner. Jest maps the two entities subpaths used
 by parse5 to their published files because it cannot resolve package exports.
 
+The HTTP clients use the [Cypress fork of request](https://github.com/cypress-io/request)
+under the original module name. The four React apps share the local
+[development server adapter](compat/dev-server/index.cjs). React Scripts 5
+still passes the two old middleware callbacks and calls `close` on exit.
+The adapter passes those hooks to [webpack-dev-server 6](https://github.com/webpack/webpack-dev-server/blob/main/migration-v6.md)
+and keeps its default host and origin checks. It also lets webpack load the
+two CommonJS logging modules of the development client as code. React
+Scripts would otherwise emit them as files for download. Remove the
+adapter when the apps no longer start through React Scripts.
+
+After installing all four apps, run `node --test compat/dev-server.test.cjs`
+from this directory. The test serves a small bundle on loopback and checks
+the index fallback and service worker. For a local preview, set
+`HOST=127.0.0.1` when running `yarn start` in the app directory.
+
 Truffle DB uses two local adapters for [Apollo Server 6](https://www.apollographql.com/docs/apollo-server/migration)
 and GraphQL 17. [The executor](contracts/uma/compat/execute/index.js) maps Truffle's positional
 arguments to a single options object. [The server](contracts/uma/compat/apollo/index.js) passes the
