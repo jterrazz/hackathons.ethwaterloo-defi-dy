@@ -65,7 +65,14 @@
             "src/**/*.{js,jsx,ts,tsx}",
             "!<rootDir>/node_modules/",
             "!<rootDir>/src/assets/**"
-        ]
+        ],
+        "transformIgnorePatterns": [
+            "[/\\\\]node_modules[/\\\\](?!(decode-uri-component-esm|domutils|domutils-esm|dom-serializer|domelementtype|domhandler|entities|parse5)[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+            "^.+\\.module\\.(css|sass|scss)$"
+        ],
+        "moduleNameMapper": {
+            "^entities/(decode|escape)$": "entities/dist/$1.js"
+        }
     },
     "browserslist": [
         ">0.2%",
@@ -144,7 +151,11 @@
         "elliptic": "6.6.1",
         "ethereumjs-abi": "0.6.8",
         "lodash": "4.18.1",
-        "underscore": "1.13.9"
+        "underscore": "1.13.9",
+        "**/decode-uri-component": "file:./compat/decode-uri",
+        "**/domutils": "file:./compat/dom",
+        "**/cheerio/parse5": "8.1.1",
+        "**/parse5-htmlparser2-tree-adapter/parse5": "8.1.1"
     },
     "engines": {
         "node": ">=24"

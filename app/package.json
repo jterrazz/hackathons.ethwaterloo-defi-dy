@@ -53,7 +53,8 @@
     "elliptic": "6.6.1",
     "ethereumjs-abi": "0.6.8",
     "lodash": "4.18.1",
-    "underscore": "1.13.9"
+    "underscore": "1.13.9",
+    "**/decode-uri-component": "file:./compat/decode-uri"
   },
   "engines": {
     "node": ">=24"

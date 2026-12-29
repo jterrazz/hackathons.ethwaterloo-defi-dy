@@ -33,6 +33,12 @@
       "last 1 safari version"
     ]
   },
+  "jest": {
+    "transformIgnorePatterns": [
+      "[/\\\\]node_modules[/\\\\](?!decode-uri-component-esm[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+      "^.+\\.module\\.(css|sass|scss)$"
+    ]
+  },
   "resolutions": {
     "**/css-minimizer-webpack-plugin/serialize-javascript": "7.1.7",
     "**/eth-lib/ws": "7.5.16",
@@ -50,7 +56,8 @@
     "**/swarm-js/tar": "8.2.3",
     "**/webpack-dev-server/webpack-dev-middleware": "7.4.6",
     "elliptic": "6.6.1",
-    "ethereumjs-abi": "0.6.8"
+    "ethereumjs-abi": "0.6.8",
+    "**/decode-uri-component": "file:./compat/decode-uri"
   },
   "engines": {
     "node": ">=24"

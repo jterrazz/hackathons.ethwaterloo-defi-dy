@@ -82,7 +82,9 @@
     "ethereumjs-abi": "0.6.8",
     "ganache": "npm:@ganache/core@0.10.2",
     "lodash": "4.18.1",
-    "underscore": "1.13.9"
+    "underscore": "1.13.9",
+    "**/decode-uri-component": "file:./compat/decode-uri",
+    "**/domutils": "file:./compat/dom"
   },
   "engines": {
     "node": ">=24"

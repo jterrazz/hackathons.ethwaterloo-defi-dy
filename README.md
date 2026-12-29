@@ -35,6 +35,21 @@ do
 done
 ```
 
+The local `compat/decode-uri` adapters let CommonJS callers use the default
+export of [decode-uri-component 0.5.1](https://github.com/advisories/GHSA-qr28-fpjm-wq7f).
+The registry supplies the decoder. Each install root that needs the adapter
+contains its own copy so it can still be installed on its own. Remove it once
+the callers accept the module directly.
+
+The `compat/dom` adapter keeps the older selectors working with
+[domutils 4.1.2](https://github.com/fb55/domutils). It takes the node checks
+from domhandler and uses the native array search for `findOneChild`.
+Remove the adapter when the selectors support domutils 4 directly.
+
+The `0xapp` tests use Jest 27 through Create React App. Babel compiles the
+DOM packages for this older runner. Jest maps the two entities subpaths used
+by parse5 to their published files because it cannot resolve package exports.
+
 UMA uses the unbundled Ganache Core and CLI from the Ganache 7.9.2 release
 so that Yarn can update their transitive dependencies.
 
