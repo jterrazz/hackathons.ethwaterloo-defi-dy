@@ -23,7 +23,7 @@ md_to_adoc() {
     sed -i.bak 's/\.md)/.html)/' $tmpfile
 
     # Use pandoc to do the remainder of the conversion and output to the destination.
-    pandoc --atx-headers --verbose --wrap=none --toc --reference-links -f gfm -s -o $outfile -t asciidoc $tmpfile
+    pandoc --verbose --wrap=none --toc --reference-links -f gfm -s -o $outfile -t asciidoc $tmpfile
 }
 
 START_DIR=$(pwd)
