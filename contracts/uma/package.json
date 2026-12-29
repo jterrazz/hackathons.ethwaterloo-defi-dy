@@ -7,7 +7,8 @@
     "prettier_check": "npm run prettier_vanilla -- --check",
     "prettier_vanilla": "prettier --bracket-spacing 'core/**/*.js' 'common/**/*.js' '*.js' 'sponsor-dapp/src/**/*.js' 'voter-dapp/src/**/*.js' 'sponsor-dapp-v2/src/**/*.js'",
     "compile:local": "cd core && truffle compile --config ../truffle.compile.js --all",
-    "compile:tokensale": "cd ../tokensale && truffle compile --config ../uma/truffle.compile.js --all"
+    "compile:tokensale": "cd ../tokensale && truffle compile --config ../uma/truffle.compile.js --all",
+    "test:truffle-db": "node --test compat/truffle.test.cjs"
   },
   "author": "UMA Team",
   "license": "MIT",
@@ -45,7 +46,9 @@
     "truffle-assertions": "0.9.2",
     "truffle-contract": "npm:@truffle/contract@^4.6.31",
     "truffle-hdwallet-provider": "npm:@truffle/hdwallet-provider@^2.1.15",
-    "web3": "1.10.4"
+    "web3": "1.10.4",
+    "graphql": "file:./compat/execute",
+    "apollo-server": "file:./compat/apollo"
   },
   "optionalDependencies": {
     "solidity-docgen": "github:UMAprotocol/solidity-docgen#5d69fed6448b6561127f9ea854d4c7a8bcf26a84"
@@ -86,12 +89,13 @@
     "**/domutils": "file:./compat/dom",
     "**/@graphql-tools/delegate": "12.3.6",
     "**/@graphql-tools/schema": "10.1.5",
-    "**/@graphql-tools/mock": "9.1.18",
     "**/@truffle/db/pouchdb": "9.0.0",
     "**/@truffle/db/pouchdb-find": "9.0.0",
     "**/@truffle/db/pouchdb-adapter-memory": "9.0.0",
     "**/pouchdb/level": "7.0.1",
-    "**/eth-crypto/ethers/ws": "8.23.4"
+    "**/eth-crypto/ethers/ws": "8.23.4",
+    "**/graphql": "file:./compat/execute",
+    "**/apollo-server": "file:./compat/apollo"
   },
   "engines": {
     "node": ">=24"
