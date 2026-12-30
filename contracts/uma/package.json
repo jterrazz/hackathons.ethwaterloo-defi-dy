@@ -95,7 +95,7 @@
     "**/request": "npm:@cypress/request@4.0.1",
     "**/css-what": "8.1.0",
     "**/yargs/yargs-parser": "22.0.1",
-    "**/@truffle/provider/**/web3-bzz/got": "11.8.6",
+    "**/solidity-coverage/@truffle/provider/web3": "1.10.4",
     "**/solhint/glob": "15.0.19",
     "**/uuid": "14.0.3"
   },

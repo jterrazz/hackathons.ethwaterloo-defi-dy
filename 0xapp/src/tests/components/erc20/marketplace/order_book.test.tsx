@@ -7,10 +7,10 @@ import React from 'react';
 import { Provider } from 'react-redux';
 import renderer from 'react-test-renderer';
 import configureMockStore from 'redux-mock-store';
-import { ThemeProvider } from 'styled-components';
 
 import { OrderBookTableWithTheme } from '../../../../components/erc20/marketplace/order_book';
 import { DefaultTheme } from '../../../../themes/default_theme';
+import { ThemeProvider } from '../../../../themes/theme_provider';
 import { openOrder, tokenFactory } from '../../../../util/test-utils';
 import { OrderSide, Token, Web3State } from '../../../../util/types';
 

@@ -50,37 +50,21 @@ export const convertBalanceStateAsync = createAsyncAction(
     'blockchain/CONVERT_BALANCE_STATE_fetch_failure',
 )<void, void, void>();
 
-export const initializeBlockchainData = createAction('blockchain/init', resolve => {
-    return (blockchainData: Partial<BlockchainState>) => resolve(blockchainData);
-});
+export const initializeBlockchainData = createAction('blockchain/init')<Partial<BlockchainState>>();
 
-export const setEthAccount = createAction('blockchain/ETH_ACCOUNT_set', resolve => {
-    return (ethAccount: string) => resolve(ethAccount);
-});
+export const setEthAccount = createAction('blockchain/ETH_ACCOUNT_set')<string>();
 
-export const setWeb3State = createAction('blockchain/WEB3_STATE_set', resolve => {
-    return (web3State: Web3State) => resolve(web3State);
-});
+export const setWeb3State = createAction('blockchain/WEB3_STATE_set')<Web3State>();
 
-export const setTokenBalances = createAction('blockchain/TOKEN_BALANCES_set', resolve => {
-    return (tokenBalances: TokenBalance[]) => resolve(tokenBalances);
-});
+export const setTokenBalances = createAction('blockchain/TOKEN_BALANCES_set')<TokenBalance[]>();
 
-export const setEthBalance = createAction('blockchain/ETH_BALANCE_set', resolve => {
-    return (ethBalance: BigNumber) => resolve(ethBalance);
-});
+export const setEthBalance = createAction('blockchain/ETH_BALANCE_set')<BigNumber>();
 
-export const setWethBalance = createAction('blockchain/WETH_BALANCE_set', resolve => {
-    return (wethBalance: BigNumber) => resolve(wethBalance);
-});
+export const setWethBalance = createAction('blockchain/WETH_BALANCE_set')<BigNumber>();
 
-export const setWethTokenBalance = createAction('blockchain/WETH_TOKEN_BALANCE_set', resolve => {
-    return (wethTokenBalance: TokenBalance | null) => resolve(wethTokenBalance);
-});
+export const setWethTokenBalance = createAction('blockchain/WETH_TOKEN_BALANCE_set')<TokenBalance | null>();
 
-export const setGasInfo = createAction('blockchain/GAS_INFO_set', resolve => {
-    return (gasInfo: GasInfo) => resolve(gasInfo);
-});
+export const setGasInfo = createAction('blockchain/GAS_INFO_set')<GasInfo>();
 
 export const toggleTokenLock: ThunkCreator<Promise<any>> = (token: Token, isUnlocked: boolean) => {
     return async (dispatch, getState, { getContractWrappers, getWeb3Wrapper }) => {

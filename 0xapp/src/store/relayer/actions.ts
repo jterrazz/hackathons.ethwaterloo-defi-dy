@@ -35,17 +35,11 @@ import { addNotifications } from '../ui/actions';
 
 const logger = getLogger('Store::Market::Actions');
 
-export const initializeRelayerData = createAction('relayer/init', resolve => {
-    return (relayerData: RelayerState) => resolve(relayerData);
-});
+export const initializeRelayerData = createAction('relayer/init')<RelayerState>();
 
-export const setOrders = createAction('relayer/ORDERS_set', resolve => {
-    return (orders: UIOrder[]) => resolve(orders);
-});
+export const setOrders = createAction('relayer/ORDERS_set')<UIOrder[]>();
 
-export const setUserOrders = createAction('relayer/USER_ORDERS_set', resolve => {
-    return (orders: UIOrder[]) => resolve(orders);
-});
+export const setUserOrders = createAction('relayer/USER_ORDERS_set')<UIOrder[]>();
 
 export const getAllOrders: ThunkCreator = () => {
     return async (dispatch, getState) => {

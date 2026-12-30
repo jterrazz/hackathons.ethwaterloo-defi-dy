@@ -1,5 +1,5 @@
 import React, { HTMLAttributes } from 'react';
-import ReactTooltip from 'react-tooltip';
+import { Tooltip as ReactTooltip } from 'react-tooltip';
 import styled from 'styled-components';
 
 import { InfoIcon } from './icons/info_icon';
@@ -25,40 +25,38 @@ const TooltipPopup = styled.div`
     .reactTooltip {
         background-color: ${props => props.theme.componentsTheme.tooltipBackgroundColor};
         color: ${props => props.theme.componentsTheme.tooltipTextColor};
+        border-radius: 3px;
+        font-size: 13px;
         max-width: 250px;
-        opacity: 1;
+        padding: 8px 21px;
         text-align: left;
-
-        &.place-left:after {
-            border-left-color: ${props => props.theme.componentsTheme.tooltipBackgroundColor};
-        }
-
-        &.place-right:after {
-            border-right-color: ${props => props.theme.componentsTheme.tooltipBackgroundColor};
-        }
-
-        &.place-top:after {
-            border-top-color: ${props => props.theme.componentsTheme.tooltipBackgroundColor};
-        }
-
-        &.place-bottom:after {
-            border-bottom-color: ${props => props.theme.componentsTheme.tooltipBackgroundColor};
-        }
-
-        .multi-line {
-            text-align: left;
-        }
+        white-space: pre-line;
+        z-index: 999;
     }
 `;
 
+let nextTooltip = 0;
+
 export const Tooltip: React.FC<Props> = props => {
     const { iconType = IconType.Line, description, ...restProps } = props;
+    const [id] = React.useState(() => {
+        nextTooltip += 1;
+        return `info-tooltip-${nextTooltip}`;
+    });
+    const text = description && description.replace(/<br \/>/g, '\n');
     const tooltipIcon = iconType === IconType.Fill ? <InfoIconFull /> : <InfoIcon />;
 
     return (
-        <TooltipPopup data-class="reactTooltip" data-tip={description} data-multiline={true} {...restProps}>
+        <TooltipPopup data-tooltip-id={id} tabIndex={0} {...restProps}>
             {tooltipIcon}
-            <ReactTooltip />
+            <ReactTooltip
+                id={id}
+                className="reactTooltip"
+                content={text}
+                positionStrategy="fixed"
+                float={true}
+                opacity={1}
+            />
         </TooltipPopup>
     );
 };

@@ -1,21 +1,20 @@
 import React, { useMemo, useState } from "react";
 import { drizzleReactHooks } from "@drizzle/react-plugin";
-import Button from "@material-ui/core/Button";
-import Table from "@material-ui/core/Table";
-import TableBody from "@material-ui/core/TableBody";
-import TableCell from "@material-ui/core/TableCell";
-import TableHead from "@material-ui/core/TableHead";
-import TableRow from "@material-ui/core/TableRow";
-import Typography from "@material-ui/core/Typography";
+import Button from "@mui/material/Button";
+import Table from "@mui/material/Table";
+import TableBody from "@mui/material/TableBody";
+import TableCell from "@mui/material/TableCell";
+import TableHead from "@mui/material/TableHead";
+import TableRow from "@mui/material/TableRow";
+import Typography from "@mui/material/Typography";
 
-import { useTableStyles } from "./Styles.js";
+import { tableStyles } from "./Styles.js";
 import { formatDate } from "./common/FormattingUtils.js";
 import { MAX_UINT_VAL } from "./common/Constants.js";
 
 function ResolvedRequests() {
   const { drizzle, useCacheCall, useCacheEvents } = drizzleReactHooks.useDrizzle();
   const { web3 } = drizzle;
-  const classes = useTableStyles();
 
   const currentRoundId = useCacheCall("Voting", "getCurrentRoundId");
 
@@ -68,21 +67,21 @@ function ResolvedRequests() {
   });
 
   return (
-    <div className={classes.root}>
+    <div style={tableStyles.root}>
       <Typography variant="h6" component="h6">
         Resolved Requests
       </Typography>
       <Table style={{ marginBottom: "10px" }}>
-        <TableHead className={classes.tableHeader}>
+        <TableHead>
           <TableRow>
-            <TableCell className={classes.tableHeaderCell}>Price Feed</TableCell>
-            <TableCell className={classes.tableHeaderCell}>Timestamp</TableCell>
-            <TableCell className={classes.tableHeaderCell}>Status</TableCell>
-            <TableCell className={classes.tableHeaderCell}>Your Vote</TableCell>
-            <TableCell className={classes.tableHeaderCell}>Correct Vote</TableCell>
+            <TableCell style={tableStyles.tableHeaderCell}>Price Feed</TableCell>
+            <TableCell style={tableStyles.tableHeaderCell}>Timestamp</TableCell>
+            <TableCell style={tableStyles.tableHeaderCell}>Status</TableCell>
+            <TableCell style={tableStyles.tableHeaderCell}>Your Vote</TableCell>
+            <TableCell style={tableStyles.tableHeaderCell}>Correct Vote</TableCell>
           </TableRow>
         </TableHead>
-        <TableBody className={classes.tableBody}>
+        <TableBody>
           {resolvedEventsSorted.map((event, index) => {
             const resolutionData = event.returnValues;
 

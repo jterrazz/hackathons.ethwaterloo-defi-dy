@@ -1,5 +1,5 @@
 import React from "react";
-import { Link, Redirect } from "react-router-dom";
+import { Link, Navigate } from "react-router";
 import { useNumRegisteredContracts, useEthFaucetUrl, useDaiFaucetRequest } from "lib/custom-hooks";
 import { useSendGaPageview } from "lib/google-analytics";
 
@@ -16,7 +16,7 @@ function StartScreen() {
   }
 
   if (numContracts !== 0) {
-    return <Redirect to="/ViewPositions" />;
+    return <Navigate replace to="/ViewPositions" />;
   }
 
   return (

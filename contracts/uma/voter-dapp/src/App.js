@@ -3,11 +3,10 @@ import { drizzleReactHooks } from "@drizzle/react-plugin";
 import "./App.css";
 import Dashboard from "./Dashboard";
 import DrizzleLogin from "./DrizzleLogin.js";
-import { createMuiTheme } from "@material-ui/core/styles";
-import { ThemeProvider } from "@material-ui/styles";
+import { createTheme, ThemeProvider } from "@mui/material/styles";
 
 function App() {
-  const theme = createMuiTheme({
+  const theme = createTheme({
     palette: {
       primary: {
         main: "#FF4A4A"
@@ -17,20 +16,14 @@ function App() {
       }
     },
     typography: {
-      useNextVariants: true,
       fontFamily: "Verdana"
     },
-    overrides: {
+    components: {
       MuiTableHead: {
-        root: {
-          background: "#b2b7bf",
-          fontWeight: "750"
-        }
+        styleOverrides: { root: { background: "#b2b7bf", fontWeight: "750" } }
       },
       MuiTable: {
-        root: {
-          background: "#e4e7ed"
-        }
+        styleOverrides: { root: { background: "#e4e7ed" } }
       }
     }
   });

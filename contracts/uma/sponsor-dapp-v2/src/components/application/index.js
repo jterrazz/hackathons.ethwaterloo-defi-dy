@@ -1,5 +1,6 @@
 import React from "react";
-import { Switch, Route, withRouter } from "react-router-dom";
+import { useLocation } from "react-router";
+import Pages from "./Pages";
 import { TransitionGroup, CSSTransition } from "react-transition-group";
 
 import routes from "lib/routes";
@@ -7,7 +8,8 @@ import routes from "lib/routes";
 import { drizzleReactHooks } from "@drizzle/react-plugin";
 import { useInitializeGoogleAnalytics } from "lib/google-analytics";
 
-function App(props) {
+export default function App() {
+  const location = useLocation();
   useInitializeGoogleAnalytics();
 
   const isDrizzleInitialized = drizzleReactHooks.useDrizzleState(drizzleState => ({
@@ -26,7 +28,6 @@ function App(props) {
     );
   }
 
-  const { location } = props;
   return (
     <div className="App">
       <TransitionGroup>
@@ -42,15 +43,9 @@ function App(props) {
             }
           }}
         >
-          <Switch>
-            {routes.map(route => (
-              <Route key={route.path} {...route} />
-            ))}
-          </Switch>
+          <Pages routes={routes} location={location} />
         </CSSTransition>
       </TransitionGroup>
     </div>
   );
 }
-
-export default withRouter(App);

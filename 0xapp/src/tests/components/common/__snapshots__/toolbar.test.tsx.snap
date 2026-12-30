@@ -2,20 +2,20 @@
 
 exports[`Toolbar Toolbar to match snapshot 1`] = `
 <div
-  className="sc-dcJsrY dPMzza"
+  className="sc-eCAnMj kNSwba"
 >
   <div
-    className="sc-iGgWBj bnepfM"
+    className="sc-jSFhCs fUCZcZ"
   >
     <label>
       Start Content
     </label>
   </div>
   <div
-    className="sc-gsFSXq cIzunu"
+    className="sc-gKzZqJ FPGkF"
   />
   <div
-    className="sc-kAyceB fVqrNy"
+    className="sc-iCoImS bdaYpL"
   >
     <label>
       End Content

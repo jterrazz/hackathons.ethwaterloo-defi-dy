@@ -4,10 +4,10 @@
 
 import React from 'react';
 import renderer from 'react-test-renderer';
-import { ThemeProvider } from 'styled-components';
 
 import { OwnerBadge } from '../../../../components/erc721/collectibles/owner_badge';
 import { DefaultTheme } from '../../../../themes/default_theme';
+import { ThemeProvider } from '../../../../themes/theme_provider';
 
 const theme = new DefaultTheme();
 

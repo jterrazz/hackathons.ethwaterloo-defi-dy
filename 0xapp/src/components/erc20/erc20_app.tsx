@@ -1,11 +1,11 @@
 import React from 'react';
 import { Route, Switch } from 'react-router';
-import { ThemeProvider } from 'styled-components';
 
 import { ERC20_APP_BASE_PATH } from '../../common/constants';
 import { AdBlockDetector } from '../../components/common/adblock_detector';
 import { GeneralLayout } from '../../components/general_layout';
 import { getThemeByMarketplace } from '../../themes/theme_meta_data_utils';
+import { ThemeProvider } from '../../themes/theme_provider';
 import { MARKETPLACES } from '../../util/types';
 
 import { ToolbarContentContainer } from './common/toolbar_content';

@@ -2,11 +2,11 @@
 
 exports[`TokenIcon TokenIcon MLN to match snapshot 1`] = `
 <div
-  className="sc-aXZVg jezjza"
+  className="sc-bdnzsD kPEVyK"
   color="#232332"
 >
   <label
-    className="sc-gEvEer elCsqb"
+    className="sc-gtstiM bVBIhi"
   >
     MLN
   </label>
@@ -15,11 +15,11 @@ exports[`TokenIcon TokenIcon MLN to match snapshot 1`] = `
 
 exports[`TokenIcon TokenIcon ZRX to match snapshot 1`] = `
 <div
-  className="sc-aXZVg jezjza"
+  className="sc-bdnzsD kPEVyK"
   color="#232332"
 >
   <label
-    className="sc-gEvEer elCsqb"
+    className="sc-gtstiM bVBIhi"
   >
     ZRX
   </label>
@@ -28,11 +28,11 @@ exports[`TokenIcon TokenIcon ZRX to match snapshot 1`] = `
 
 exports[`TokenIcon Without token 1`] = `
 <div
-  className="sc-aXZVg jezjza"
+  className="sc-bdnzsD kPEVyK"
   color="#232332"
 >
   <label
-    className="sc-gEvEer elCsqb"
+    className="sc-gtstiM bVBIhi"
   >
     TEST
   </label>

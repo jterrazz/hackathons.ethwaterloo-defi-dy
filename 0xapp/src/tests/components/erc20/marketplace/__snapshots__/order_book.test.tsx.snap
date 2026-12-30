@@ -2,238 +2,238 @@
 
 exports[`OrderBookTable Check if my size renders an item with more than two decimals 1`] = `
 <div
-  className="sc-aXZVg kyprGE sc-gEvEer eNTqkq sc-ikkxIA fDogEb"
+  className="sc-bdnzsD khTjYf sc-gtstiM dXYOfQ sc-dIvsTH fzttah"
 >
   <div
-    className="sc-eqUAAy fSFEGo"
+    className="sc-dlnkXd dIEUGJ"
   >
     <h1
-      className="sc-fqkvVR iiJPRs"
+      className="sc-hKFvXS dFjimy"
     >
       Orderbook
     </h1>
   </div>
   <div
-    className="sc-dcJsrY lmSRhU"
+    className="sc-eCAnMj SiQZz"
   >
     <div
-      className="sc-dAbbOL sc-fUnMCh hrYmlS iYzFzE"
+      className="sc-hHEgPU sc-kfYnyW hJIlmk djGwPA"
     >
       <div
-        className="sc-jlZhew kdChwY"
+        className="sc-crzmZL dLKyNZ"
       >
         Trade size
       </div>
       <div
-        className="sc-jlZhew kdChwY"
+        className="sc-crzmZL dLKyNZ"
       >
         Price (
         MOCK6
         )
       </div>
       <div
-        className="sc-jlZhew sc-eldPxv kdChwY iAcvtV"
+        className="sc-crzmZL sc-fFSRuM dLKyNZ kOuxGH"
       >
         My Size
       </div>
     </div>
     <div
-      className="sc-fHjqPf qjpap"
+      className="sc-bCwgBs kKqRwu"
       onScroll={[Function]}
     >
       <div
-        className="sc-hmdomO iKdGnU"
+        className="sc-iwakQh kMZGKG"
       >
         <div
-          className="sc-bXCLTC sc-jsJBEP gNGByA hKISWu"
+          className="sc-cxNJjd sc-lmgRXI XaWho gTZjfc"
         >
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-fXSgeo diaSqc"
+                className="sc-jNnnFn fSiMTQ"
               >
                 1.1235
               </span>
               <span
-                className="sc-JrDLc idvUMO"
+                className="sc-dPaLYj iTBAXL"
               >
                 
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.5000000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX fpvloI hteXlb"
+              className="sc-dIrtu sc-kslthM gbOWTg kCNnZH"
               id="mySize"
             >
               1.0000
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-fjvvzt gmnehu"
+                className="sc-bBjQrS jyeWkq"
               >
                 1.1235
               </span>
               <span
-                className="sc-bbSZdi cCZdll"
+                className="sc-cOienF lfRRDh"
               >
                 
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.0200000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-fBWQRz fZoauy"
+                className="sc-AriHo kCdHPB"
               >
                 1.1235
               </span>
               <span
-                className="sc-hknOHE kUjPZq"
+                className="sc-khIifb fDXxQC"
               >
                 
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.0100000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-uVWWZ gTfyJF"
+                className="sc-hTRmyK kagrSZ"
               >
                 1.1234
               </span>
               <span
-                className="sc-hCPjZK faTyYR"
+                className="sc-jgPAux jNqdAk"
               >
                 
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.0100000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-Nxspf eHlUcP"
+                className="sc-gSYEOg jjToGI"
               >
                 1.123
               </span>
               <span
-                className="sc-cfxfcM dZlttA"
+                className="sc-laZKDL dAXHFR"
               >
                 0
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.0100000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-gFAWRd hYHwSt"
+                className="sc-iNiOXu jwzLEM"
               >
                 1.12
               </span>
               <span
-                className="sc-gmPhUn jkTalE"
+                className="sc-jffFOs fVEiWJ"
               >
                 00
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.0100000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
@@ -241,55 +241,55 @@ exports[`OrderBookTable Check if my size renders an item with more than two deci
           </div>
         </div>
         <div
-          className="sc-fPXMVe sc-gFqAkR kLBzeE wCvFp"
+          className="sc-bkbmkF sc-iemYdO hGLqYE emIWXp"
         >
           <div
-            className="sc-cwHptR sc-dLMFU hgmPhV bbHhPH"
+            className="sc-dIrtu sc-hBMWkf ggkhZF karJsw"
           >
             Spread
           </div>
           <div
-            className="sc-cwHptR hgmPhV"
+            className="sc-dIrtu ggkhZF"
           >
             0.0300000
           </div>
           <div
-            className="sc-cwHptR sc-cPiKLX cIalEI hteXlb"
+            className="sc-dIrtu sc-kslthM bvGweA kCNnZH"
           >
             3.00
             %
           </div>
         </div>
         <div
-          className="sc-bXCLTC sc-eeDRCY gNGByA kgSgcl"
+          className="sc-cxNJjd sc-iJCSSv XaWho eCmWmA"
         >
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-hRJfrW cJBtLD"
+                className="sc-eJoaEl PlNlE"
               >
                 2
               </span>
               <span
-                className="sc-iHbSHJ HJKmX"
+                className="sc-oecYy iigUEI"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR gbDIGj"
+              className="sc-dIrtu bWHqpD"
             >
               0.5000000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
@@ -304,142 +304,142 @@ exports[`OrderBookTable Check if my size renders an item with more than two deci
 
 exports[`OrderBookTable Renders my size column with value 1`] = `
 <div
-  className="sc-aXZVg kyprGE sc-gEvEer eNTqkq sc-ikkxIA fDogEb"
+  className="sc-bdnzsD khTjYf sc-gtstiM dXYOfQ sc-dIvsTH fzttah"
 >
   <div
-    className="sc-eqUAAy fSFEGo"
+    className="sc-dlnkXd dIEUGJ"
   >
     <h1
-      className="sc-fqkvVR iiJPRs"
+      className="sc-hKFvXS dFjimy"
     >
       Orderbook
     </h1>
   </div>
   <div
-    className="sc-dcJsrY lmSRhU"
+    className="sc-eCAnMj SiQZz"
   >
     <div
-      className="sc-dAbbOL sc-fUnMCh hrYmlS iYzFzE"
+      className="sc-hHEgPU sc-kfYnyW hJIlmk djGwPA"
     >
       <div
-        className="sc-jlZhew kdChwY"
+        className="sc-crzmZL dLKyNZ"
       >
         Trade size
       </div>
       <div
-        className="sc-jlZhew kdChwY"
+        className="sc-crzmZL dLKyNZ"
       >
         Price (
         MOCK2
         )
       </div>
       <div
-        className="sc-jlZhew sc-eldPxv kdChwY iAcvtV"
+        className="sc-crzmZL sc-fFSRuM dLKyNZ kOuxGH"
       >
         My Size
       </div>
     </div>
     <div
-      className="sc-fHjqPf qjpap"
+      className="sc-bCwgBs kKqRwu"
       onScroll={[Function]}
     >
       <div
-        className="sc-hmdomO iKdGnU"
+        className="sc-iwakQh kMZGKG"
       >
         <div
-          className="sc-bXCLTC sc-jsJBEP gNGByA hKISWu"
+          className="sc-cxNJjd sc-lmgRXI XaWho gTZjfc"
         >
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-koXPp ZBTlY"
+                className="sc-giAsie NRSs"
               >
                 1
               </span>
               <span
-                className="sc-bmzYkS bJcmMV"
+                className="sc-ezyYEl hefRXb"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.5000000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX fpvloI hteXlb"
+              className="sc-dIrtu sc-kslthM gbOWTg kCNnZH"
               id="mySize"
             >
               1.0000
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-iHGNWf fSupMZ"
+                className="sc-bYwxTU kbVsjd"
               >
                 1
               </span>
               <span
-                className="sc-dtBdUo erWHjB"
+                className="sc-kLoinD lbDNEW"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.0200000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-kOHTFB jBKNeE"
+                className="sc-iklHDm fujQAL"
               >
                 4
               </span>
               <span
-                className="sc-dtInlm jbWMQD"
+                className="sc-jJMHOF icwXpJ"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.0100000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
@@ -447,55 +447,55 @@ exports[`OrderBookTable Renders my size column with value 1`] = `
           </div>
         </div>
         <div
-          className="sc-fPXMVe sc-gFqAkR kLBzeE wCvFp"
+          className="sc-bkbmkF sc-iemYdO hGLqYE emIWXp"
         >
           <div
-            className="sc-cwHptR sc-dLMFU hgmPhV bbHhPH"
+            className="sc-dIrtu sc-hBMWkf ggkhZF karJsw"
           >
             Spread
           </div>
           <div
-            className="sc-cwHptR hgmPhV"
+            className="sc-dIrtu ggkhZF"
           >
             0.0300000
           </div>
           <div
-            className="sc-cwHptR sc-cPiKLX cIalEI hteXlb"
+            className="sc-dIrtu sc-kslthM bvGweA kCNnZH"
           >
             3.00
             %
           </div>
         </div>
         <div
-          className="sc-bXCLTC sc-eeDRCY gNGByA kgSgcl"
+          className="sc-cxNJjd sc-iJCSSv XaWho eCmWmA"
         >
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-kOPcWz kUOoVm"
+                className="sc-hiKheo bpSyqk"
               >
                 2
               </span>
               <span
-                className="sc-cWSHoV cZbXH"
+                className="sc-gXfUjS eyawRk"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR gbDIGj"
+              className="sc-dIrtu bWHqpD"
             >
               0.5000000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
@@ -510,30 +510,30 @@ exports[`OrderBookTable Renders my size column with value 1`] = `
 
 exports[`OrderBookTable Should not render my size column if the user does not have metamask 1`] = `
 <div
-  className="sc-aXZVg kyprGE sc-gEvEer eNTqkq sc-ikkxIA fDogEb"
+  className="sc-bdnzsD khTjYf sc-gtstiM dXYOfQ sc-dIvsTH fzttah"
 >
   <div
-    className="sc-eqUAAy fSFEGo"
+    className="sc-dlnkXd dIEUGJ"
   >
     <h1
-      className="sc-fqkvVR iiJPRs"
+      className="sc-hKFvXS dFjimy"
     >
       Orderbook
     </h1>
   </div>
   <div
-    className="sc-dcJsrY lmSRhU"
+    className="sc-eCAnMj SiQZz"
   >
     <div
-      className="sc-dAbbOL sc-fUnMCh hrYmlS iYzFzE"
+      className="sc-hHEgPU sc-kfYnyW hJIlmk djGwPA"
     >
       <div
-        className="sc-jlZhew kdChwY"
+        className="sc-crzmZL dLKyNZ"
       >
         Trade size
       </div>
       <div
-        className="sc-jlZhew kdChwY"
+        className="sc-crzmZL dLKyNZ"
       >
         Price (
         zrx
@@ -541,139 +541,139 @@ exports[`OrderBookTable Should not render my size column if the user does not ha
       </div>
     </div>
     <div
-      className="sc-fHjqPf qjpap"
+      className="sc-bCwgBs kKqRwu"
       onScroll={[Function]}
     >
       <div
-        className="sc-hmdomO iKdGnU"
+        className="sc-iwakQh kMZGKG"
       >
         <div
-          className="sc-bXCLTC sc-jsJBEP gNGByA hKISWu"
+          className="sc-cxNJjd sc-lmgRXI XaWho gTZjfc"
         >
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-klVQfs fKqZMV"
+                className="sc-hhIhnn btiXQl"
               >
                 1
               </span>
               <span
-                className="sc-bypJrT fRnDmu"
+                className="sc-eirswo knQTRA"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.5000000
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-ddjGPC heiaiC"
+                className="sc-lbVwLd dLprgD"
               >
                 1
               </span>
               <span
-                className="sc-dSCufp dzEYBi"
+                className="sc-gGLzfq jrGIIk"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.5000000
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-fxwrCY dnowhx"
+                className="sc-ckTTVj iLzJk"
               >
                 4
               </span>
               <span
-                className="sc-hIUJlX cZkXIb"
+                className="sc-fbIUUY xHrSh"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.0100000
             </div>
           </div>
         </div>
         <div
-          className="sc-fPXMVe sc-gFqAkR kLBzeE wCvFp"
+          className="sc-bkbmkF sc-iemYdO hGLqYE emIWXp"
         >
           <div
-            className="sc-cwHptR sc-dLMFU hgmPhV bbHhPH"
+            className="sc-dIrtu sc-hBMWkf ggkhZF karJsw"
           >
             Spread
           </div>
           <div
-            className="sc-cwHptR hgmPhV"
+            className="sc-dIrtu ggkhZF"
           >
             0.0300000
           </div>
           <div
-            className="sc-cwHptR sc-cPiKLX cIalEI hteXlb"
+            className="sc-dIrtu sc-kslthM bvGweA kCNnZH"
           >
             3.00
             %
           </div>
         </div>
         <div
-          className="sc-bXCLTC sc-eeDRCY gNGByA kgSgcl"
+          className="sc-cxNJjd sc-iJCSSv XaWho eCmWmA"
         >
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-jnOGJG iRBYut"
+                className="sc-FRpKR cnOVYh"
               >
                 2
               </span>
               <span
-                className="sc-dZoequ blnwa-d"
+                className="sc-fXaxCJ gFFLVH"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR gbDIGj"
+              className="sc-dIrtu bWHqpD"
             >
               0.5000000
             </div>
@@ -687,30 +687,30 @@ exports[`OrderBookTable Should not render my size column if the user does not ha
 
 exports[`OrderBookTable Should not render my size column if the user rejected the metamask permissions 1`] = `
 <div
-  className="sc-aXZVg kyprGE sc-gEvEer eNTqkq sc-ikkxIA fDogEb"
+  className="sc-bdnzsD khTjYf sc-gtstiM dXYOfQ sc-dIvsTH fzttah"
 >
   <div
-    className="sc-eqUAAy fSFEGo"
+    className="sc-dlnkXd dIEUGJ"
   >
     <h1
-      className="sc-fqkvVR iiJPRs"
+      className="sc-hKFvXS dFjimy"
     >
       Orderbook
     </h1>
   </div>
   <div
-    className="sc-dcJsrY lmSRhU"
+    className="sc-eCAnMj SiQZz"
   >
     <div
-      className="sc-dAbbOL sc-fUnMCh hrYmlS iYzFzE"
+      className="sc-hHEgPU sc-kfYnyW hJIlmk djGwPA"
     >
       <div
-        className="sc-jlZhew kdChwY"
+        className="sc-crzmZL dLKyNZ"
       >
         Trade size
       </div>
       <div
-        className="sc-jlZhew kdChwY"
+        className="sc-crzmZL dLKyNZ"
       >
         Price (
         zrx
@@ -718,139 +718,139 @@ exports[`OrderBookTable Should not render my size column if the user rejected th
       </div>
     </div>
     <div
-      className="sc-fHjqPf qjpap"
+      className="sc-bCwgBs kKqRwu"
       onScroll={[Function]}
     >
       <div
-        className="sc-hmdomO iKdGnU"
+        className="sc-iwakQh kMZGKG"
       >
         <div
-          className="sc-bXCLTC sc-jsJBEP gNGByA hKISWu"
+          className="sc-cxNJjd sc-lmgRXI XaWho gTZjfc"
         >
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-eZkCL kUoSob"
+                className="sc-dvXWSs cEzZhJ"
               >
                 1
               </span>
               <span
-                className="sc-ggpjZQ gkzWWI"
+                className="sc-TtXNf kxBdvp"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.5000000
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-cmaqmh eMBhfL"
+                className="sc-jHNgBK dhDamW"
               >
                 1
               </span>
               <span
-                className="sc-kAkpmW hcgLtm"
+                className="sc-amkkF fRcCYX"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.5000000
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-gFVvzn ctPOeh"
+                className="sc-jOFsZk ePIrV"
               >
                 4
               </span>
               <span
-                className="sc-brPLxw eIOSSG"
+                className="sc-hmbtTX gPXQWm"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.0100000
             </div>
           </div>
         </div>
         <div
-          className="sc-fPXMVe sc-gFqAkR kLBzeE wCvFp"
+          className="sc-bkbmkF sc-iemYdO hGLqYE emIWXp"
         >
           <div
-            className="sc-cwHptR sc-dLMFU hgmPhV bbHhPH"
+            className="sc-dIrtu sc-hBMWkf ggkhZF karJsw"
           >
             Spread
           </div>
           <div
-            className="sc-cwHptR hgmPhV"
+            className="sc-dIrtu ggkhZF"
           >
             0.0300000
           </div>
           <div
-            className="sc-cwHptR sc-cPiKLX cIalEI hteXlb"
+            className="sc-dIrtu sc-kslthM bvGweA kCNnZH"
           >
             3.00
             %
           </div>
         </div>
         <div
-          className="sc-bXCLTC sc-eeDRCY gNGByA kgSgcl"
+          className="sc-cxNJjd sc-iJCSSv XaWho eCmWmA"
         >
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-iMWBiJ hyLnia"
+                className="sc-eKYTjG bsLNbi"
               >
                 2
               </span>
               <span
-                className="sc-fvtFIe OCQpr"
+                className="sc-bTDMJp kLMMzc"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR gbDIGj"
+              className="sc-dIrtu bWHqpD"
             >
               0.5000000
             </div>
@@ -864,142 +864,142 @@ exports[`OrderBookTable Should not render my size column if the user rejected th
 
 exports[`OrderBookTable Should render a row of mySize with the total amount for one order 1`] = `
 <div
-  className="sc-aXZVg kyprGE sc-gEvEer eNTqkq sc-ikkxIA fDogEb"
+  className="sc-bdnzsD khTjYf sc-gtstiM dXYOfQ sc-dIvsTH fzttah"
 >
   <div
-    className="sc-eqUAAy fSFEGo"
+    className="sc-dlnkXd dIEUGJ"
   >
     <h1
-      className="sc-fqkvVR iiJPRs"
+      className="sc-hKFvXS dFjimy"
     >
       Orderbook
     </h1>
   </div>
   <div
-    className="sc-dcJsrY lmSRhU"
+    className="sc-eCAnMj SiQZz"
   >
     <div
-      className="sc-dAbbOL sc-fUnMCh hrYmlS iYzFzE"
+      className="sc-hHEgPU sc-kfYnyW hJIlmk djGwPA"
     >
       <div
-        className="sc-jlZhew kdChwY"
+        className="sc-crzmZL dLKyNZ"
       >
         Trade size
       </div>
       <div
-        className="sc-jlZhew kdChwY"
+        className="sc-crzmZL dLKyNZ"
       >
         Price (
         MOCK4
         )
       </div>
       <div
-        className="sc-jlZhew sc-eldPxv kdChwY iAcvtV"
+        className="sc-crzmZL sc-fFSRuM dLKyNZ kOuxGH"
       >
         My Size
       </div>
     </div>
     <div
-      className="sc-fHjqPf qjpap"
+      className="sc-bCwgBs kKqRwu"
       onScroll={[Function]}
     >
       <div
-        className="sc-hmdomO iKdGnU"
+        className="sc-iwakQh kMZGKG"
       >
         <div
-          className="sc-bXCLTC sc-jsJBEP gNGByA hKISWu"
+          className="sc-cxNJjd sc-lmgRXI XaWho gTZjfc"
         >
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-eBMEME jRrGon"
+                className="sc-cBooZL klEwuL"
               >
                 1
               </span>
               <span
-                className="sc-dCFHLb fFLDRi"
+                className="sc-ciSjyY gnEZfm"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.5000000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX fpvloI hteXlb"
+              className="sc-dIrtu sc-kslthM gbOWTg kCNnZH"
               id="mySize"
             >
               2.0000
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-fhzFiK eCSIgA"
+                className="sc-jcwnNN fGewpM"
               >
                 1
               </span>
               <span
-                className="sc-jxOSlx gRBESz"
+                className="sc-carGRO eoudFD"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.5000000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX fpvloI hteXlb"
+              className="sc-dIrtu sc-kslthM gbOWTg kCNnZH"
               id="mySize"
             >
               2.0000
             </div>
           </div>
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-lcIPJg ctodvf"
+                className="sc-iTVLgD kyZvjc"
               >
                 4
               </span>
               <span
-                className="sc-kdBSHD hmQGRL"
+                className="sc-iBzFFQ hTWSJx"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR jiOVsM"
+              className="sc-dIrtu ZAlGo"
             >
               1.0100000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
@@ -1007,55 +1007,55 @@ exports[`OrderBookTable Should render a row of mySize with the total amount for 
           </div>
         </div>
         <div
-          className="sc-fPXMVe sc-gFqAkR kLBzeE wCvFp"
+          className="sc-bkbmkF sc-iemYdO hGLqYE emIWXp"
         >
           <div
-            className="sc-cwHptR sc-dLMFU hgmPhV bbHhPH"
+            className="sc-dIrtu sc-hBMWkf ggkhZF karJsw"
           >
             Spread
           </div>
           <div
-            className="sc-cwHptR hgmPhV"
+            className="sc-dIrtu ggkhZF"
           >
             0.0300000
           </div>
           <div
-            className="sc-cwHptR sc-cPiKLX cIalEI hteXlb"
+            className="sc-dIrtu sc-kslthM bvGweA kCNnZH"
           >
             3.00
             %
           </div>
         </div>
         <div
-          className="sc-bXCLTC sc-eeDRCY gNGByA kgSgcl"
+          className="sc-cxNJjd sc-iJCSSv XaWho eCmWmA"
         >
           <div
-            className="sc-dAbbOL sc-feUZmu hrYmlS iCXLur"
+            className="sc-hHEgPU sc-dlMBFN hJIlmk dFuVnw"
             onClick={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
           >
             <div
-              className="sc-cwHptR fpvloI"
+              className="sc-dIrtu gbOWTg"
             >
               <span
-                className="sc-tagGq fczWtk"
+                className="sc-efIavJ kIBYFj"
               >
                 2
               </span>
               <span
-                className="sc-esYiGF cwjjSu"
+                className="sc-cTJjqy fvGfVq"
               >
                 .0000
               </span>
             </div>
             <div
-              className="sc-cwHptR gbDIGj"
+              className="sc-dIrtu bWHqpD"
             >
               0.5000000
             </div>
             <div
-              className="sc-cwHptR sc-cPiKLX iwrXaR hteXlb"
+              className="sc-dIrtu sc-kslthM hDFbMZ kCNnZH"
               id="mySize"
             >
               -
