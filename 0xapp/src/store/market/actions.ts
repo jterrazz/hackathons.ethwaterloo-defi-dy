@@ -14,30 +14,21 @@ import { getOrderbookAndUserOrders } from '../actions';
 
 const logger = getLogger('Market::Actions');
 
-export const setMarketTokens = createAction('market/MARKET_TOKENS_set', resolve => {
-    return ({ baseToken, quoteToken }: { baseToken: Token; quoteToken: Token }) => resolve({ baseToken, quoteToken });
-});
+export const setMarketTokens = createAction(
+    'market/MARKET_TOKENS_set',
+    ({ baseToken, quoteToken }: { baseToken: Token; quoteToken: Token }) => ({ baseToken, quoteToken }),
+)();
 
-export const setCurrencyPair = createAction('market/CURRENCY_PAIR_set', resolve => {
-    return (currencyPair: CurrencyPair) => resolve(currencyPair);
-});
+export const setCurrencyPair = createAction('market/CURRENCY_PAIR_set')<CurrencyPair>();
 
-export const setMarkets = createAction('market/MARKETS_set', resolve => {
-    return (markets: Market[]) => resolve(markets);
-});
+export const setMarkets = createAction('market/MARKETS_set')<Market[]>();
 
 // Market Price Ether Actions
-export const fetchMarketPriceEtherError = createAction('market/PRICE_ETHER_fetch_failure', resolve => {
-    return (payload: any) => resolve(payload);
-});
+export const fetchMarketPriceEtherError = createAction('market/PRICE_ETHER_fetch_failure')<any>();
 
-export const fetchMarketPriceEtherStart = createAction('market/PRICE_ETHER_fetch_request', resolve => {
-    return () => resolve();
-});
+export const fetchMarketPriceEtherStart = createAction('market/PRICE_ETHER_fetch_request')();
 
-export const fetchMarketPriceEtherUpdate = createAction('market/PRICE_ETHER_fetch_success', resolve => {
-    return (ethInUsd: BigNumber) => resolve(ethInUsd);
-});
+export const fetchMarketPriceEtherUpdate = createAction('market/PRICE_ETHER_fetch_success')<BigNumber>();
 
 export const changeMarket: ThunkCreator = (currencyPair: CurrencyPair) => {
     return async (dispatch, getState) => {

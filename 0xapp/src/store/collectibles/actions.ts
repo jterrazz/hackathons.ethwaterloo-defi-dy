@@ -24,9 +24,7 @@ export const fetchAllCollectiblesAsync = createAsyncAction(
     Error
 >();
 
-export const selectCollectible = createAction('collectibles/selectCollectible', resolve => {
-    return (collectible: Collectible | null) => resolve(collectible);
-});
+export const selectCollectible = createAction('collectibles/selectCollectible')<Collectible | null>();
 
 export const getAllCollectibles: ThunkCreator = () => {
     return async (dispatch, getState, { getCollectiblesMetadataGateway, getWeb3Wrapper }) => {

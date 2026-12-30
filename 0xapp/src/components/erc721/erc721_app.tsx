@@ -1,9 +1,10 @@
 import React from 'react';
 import { Route, Switch } from 'react-router';
-import styled, { ThemeProvider } from 'styled-components';
+import styled from 'styled-components';
 
 import { ERC721_APP_BASE_PATH } from '../../common/constants';
 import { getThemeByMarketplace } from '../../themes/theme_meta_data_utils';
+import { ThemeProvider } from '../../themes/theme_provider';
 import { MARKETPLACES } from '../../util/types';
 import { AdBlockDetector } from '../common/adblock_detector';
 import { CheckMetamaskStateModalContainer } from '../common/check_metamask_state_modal_container';

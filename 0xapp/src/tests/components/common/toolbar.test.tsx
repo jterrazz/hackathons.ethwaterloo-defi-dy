@@ -4,10 +4,10 @@
 
 import React from 'react';
 import renderer from 'react-test-renderer';
-import { ThemeProvider } from 'styled-components';
 
 import { Toolbar } from '../../../components/common/toolbar';
 import { DefaultTheme } from '../../../themes/default_theme';
+import { ThemeProvider } from '../../../themes/theme_provider';
 import { Web3State } from '../../../util/types';
 
 const theme = new DefaultTheme();

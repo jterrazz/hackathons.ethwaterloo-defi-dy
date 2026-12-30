@@ -1,19 +1,19 @@
 import React, { useEffect, useMemo, useState, useReducer } from "react";
-import Button from "@material-ui/core/Button";
-import Checkbox from "@material-ui/core/Checkbox";
+import Button from "@mui/material/Button";
+import Checkbox from "@mui/material/Checkbox";
 import { drizzleReactHooks } from "@drizzle/react-plugin";
-import Table from "@material-ui/core/Table";
-import TableBody from "@material-ui/core/TableBody";
-import TableCell from "@material-ui/core/TableCell";
-import TableHead from "@material-ui/core/TableHead";
-import TableRow from "@material-ui/core/TableRow";
-import TextField from "@material-ui/core/TextField";
-import Typography from "@material-ui/core/Typography";
+import Table from "@mui/material/Table";
+import TableBody from "@mui/material/TableBody";
+import TableCell from "@mui/material/TableCell";
+import TableHead from "@mui/material/TableHead";
+import TableRow from "@mui/material/TableRow";
+import TextField from "@mui/material/TextField";
+import Typography from "@mui/material/Typography";
 
 import { formatDate, formatWei } from "./common/FormattingUtils.js";
 import { VotePhasesEnum } from "./common/Enums.js";
 import { decryptMessage, deriveKeyPairFromSignatureMetamask, encryptMessage } from "./common/Crypto.js";
-import { useTableStyles } from "./Styles.js";
+import { tableStyles } from "./Styles.js";
 const { getKeyGenMessage } = require("./common/EncryptionHelper.js");
 
 const editStateReducer = (state, action) => {
@@ -36,7 +36,6 @@ const editStateReducer = (state, action) => {
 function ActiveRequests() {
   const { drizzle, useCacheCall, useCacheEvents, useCacheSend } = drizzleReactHooks.useDrizzle();
   const { web3 } = drizzle;
-  const classes = useTableStyles();
 
   const [checkboxesChecked, setCheckboxesChecked] = useState({});
   const check = (index, event) => {
@@ -265,6 +264,7 @@ function ActiveRequests() {
     if (editState[index]) {
       return (
         <TextField
+          variant="standard"
           defaultValue={statusDetails[index].currentVote}
           onChange={event => editCommittedValue(index, event)}
         />
@@ -292,23 +292,23 @@ function ActiveRequests() {
   };
 
   return (
-    <div className={classes.root}>
+    <div style={tableStyles.root}>
       <Typography variant="h6" component="h6">
         Active Requests
       </Typography>
       <Table style={{ marginBottom: "10px" }}>
         <TableHead>
           <TableRow>
-            <TableCell className={classes.tableHeaderCell}>Price Feed</TableCell>
-            <TableCell className={classes.tableHeaderCell}>
+            <TableCell style={tableStyles.tableHeaderCell}>Price Feed</TableCell>
+            <TableCell style={tableStyles.tableHeaderCell}>
               <Checkbox disabled />
             </TableCell>
-            <TableCell className={classes.tableHeaderCell}>Timestamp</TableCell>
-            <TableCell className={classes.tableHeaderCell}>Status</TableCell>
-            <TableCell className={classes.tableHeaderCell}>Current Vote</TableCell>
+            <TableCell style={tableStyles.tableHeaderCell}>Timestamp</TableCell>
+            <TableCell style={tableStyles.tableHeaderCell}>Status</TableCell>
+            <TableCell style={tableStyles.tableHeaderCell}>Current Vote</TableCell>
           </TableRow>
         </TableHead>
-        <TableBody className={classes.tableBody}>
+        <TableBody>
           {pendingRequests.map((pendingRequest, index) => {
             return (
               <TableRow key={index}>

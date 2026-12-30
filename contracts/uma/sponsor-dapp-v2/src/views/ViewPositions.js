@@ -1,5 +1,5 @@
 import React from "react";
-import { Link, Redirect } from "react-router-dom";
+import { Link, Navigate } from "react-router";
 import { drizzleReactHooks } from "@drizzle/react-plugin";
 import TokenizedDerivative from "contracts/TokenizedDerivative.json";
 import { formatWei, formatWithMaxDecimals } from "common/FormattingUtils";
@@ -164,7 +164,7 @@ function ViewPositions(props) {
   // TODO(mrice32): potentially merge Start and ViewPositions pages to simplify.
   // Always redirect to the start screen if there are no positions.
   if (positions.length === 0) {
-    return <Redirect to="/Start" />;
+    return <Navigate replace to="/Start" />;
   }
 
   return (

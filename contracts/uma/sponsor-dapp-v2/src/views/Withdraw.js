@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { drizzleReactHooks } from "@drizzle/react-plugin";
 import { useSendGaPageview } from "lib/google-analytics";
 

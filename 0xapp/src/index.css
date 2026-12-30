@@ -3,6 +3,10 @@
 
 html {
     font-family: 'Inter', sans-serif;
+    line-height: 1.15;
+    overflow-wrap: normal;
+    word-break: break-word;
+    -webkit-tap-highlight-color: revert;
 }
 
 @supports (font-variation-settings: normal) {
@@ -18,5 +22,50 @@ html,
 }
 
 code {
-    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+a,
+area,
+button,
+input,
+label,
+select,
+summary,
+textarea,
+[tabindex] {
+    touch-action: manipulation;
+}
+
+hr {
+    color: revert;
+    overflow: visible;
+}
+
+pre,
+kbd,
+samp {
+    font-family: revert;
+}
+
+pre {
+    overflow: visible;
+}
+
+fieldset {
+    border: revert;
+}
+
+legend {
+    display: table;
+    max-width: 100%;
 }

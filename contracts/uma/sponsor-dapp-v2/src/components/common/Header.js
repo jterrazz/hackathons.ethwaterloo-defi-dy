@@ -1,6 +1,6 @@
 import React, { Component } from "react";
 import IconSvgComponent from "components/common/IconSvgComponent";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 class Header extends Component {
   render() {

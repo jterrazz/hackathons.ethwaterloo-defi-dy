@@ -1,5 +1,5 @@
 import React, { useState, useRef } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import classNames from "classnames";
 import { CSSTransition } from "react-transition-group";
 import { useSendGaPageview, sendGaEvent } from "lib/google-analytics";

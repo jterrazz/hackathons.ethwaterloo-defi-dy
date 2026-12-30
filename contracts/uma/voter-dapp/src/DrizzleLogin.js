@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { drizzleReactHooks } from "@drizzle/react-plugin";
 import { Drizzle, generateStore } from "@drizzle/store";
 import drizzleOptions from "./drizzleOptions";
-import Button from "@material-ui/core/Button";
+import Button from "@mui/material/Button";
 import DrizzleInit from "./DrizzleInit.js";
 
 function DrizzleLogin(props) {

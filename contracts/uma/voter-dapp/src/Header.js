@@ -1,7 +1,7 @@
 import React from "react";
 import { drizzleReactHooks } from "@drizzle/react-plugin";
 import logo from "./logo.png";
-import Grid from "@material-ui/core/Grid";
+import Grid from "@mui/material/Grid";
 import { formatWei, formatWithMaxDecimals } from "./common/FormattingUtils.js";
 import BigNumber from "bignumber.js";
 
@@ -66,14 +66,14 @@ export default function Header() {
 
   return (
     <div>
-      <Grid container direction="row" alignItems="center" justify="space-between">
-        <Grid item>
+      <Grid container direction="row" sx={{ alignItems: "center", justifyContent: "space-between" }}>
+        <Grid>
           <img src={logo} alt="Logo" style={{ padding: 15 }} height="30" />
         </Grid>
-        <Grid item>
+        <Grid>
           <h1>Vote Requests</h1>
         </Grid>
-        <Grid item>
+        <Grid>
           <ul>
             <div align="right" style={textStyle}>
               Your Address: {account}

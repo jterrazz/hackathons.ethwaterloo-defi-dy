@@ -30,37 +30,23 @@ import {
 } from '../../util/types';
 import * as selectors from '../selectors';
 
-export const setHasUnreadNotifications = createAction('ui/UNREAD_NOTIFICATIONS_set', resolve => {
-    return (hasUnreadNotifications: boolean) => resolve(hasUnreadNotifications);
-});
+export const setHasUnreadNotifications = createAction('ui/UNREAD_NOTIFICATIONS_set')<boolean>();
 
-export const addNotifications = createAction('ui/NOTIFICATIONS_add', resolve => {
-    return (newNotifications: Notification[]) => resolve(newNotifications);
-});
+export const addNotifications = createAction('ui/NOTIFICATIONS_add')<Notification[]>();
 
-export const setNotifications = createAction('ui/NOTIFICATIONS_set', resolve => {
-    return (notifications: Notification[]) => resolve(notifications);
-});
+export const setNotifications = createAction('ui/NOTIFICATIONS_set')<Notification[]>();
 
-export const setOrderPriceSelected = createAction('ui/ORDER_PRICE_SELECTED_set', resolve => {
-    return (orderPriceSelected: BigNumber) => resolve(orderPriceSelected);
-});
+export const setOrderPriceSelected = createAction('ui/ORDER_PRICE_SELECTED_set')<BigNumber>();
 
-export const setStepsModalPendingSteps = createAction('ui/steps_modal/PENDING_STEPS_set', resolve => {
-    return (pendingSteps: Step[]) => resolve(pendingSteps);
-});
+export const setStepsModalPendingSteps = createAction('ui/steps_modal/PENDING_STEPS_set')<Step[]>();
 
-export const setStepsModalDoneSteps = createAction('ui/steps_modal/DONE_STEPS_set', resolve => {
-    return (doneSteps: Step[]) => resolve(doneSteps);
-});
+export const setStepsModalDoneSteps = createAction('ui/steps_modal/DONE_STEPS_set')<Step[]>();
 
-export const setStepsModalCurrentStep = createAction('ui/steps_modal/CURRENT_STEP_set', resolve => {
-    return (currentStep: Step | null) => resolve(currentStep);
-});
+export const setStepsModalCurrentStep = createAction('ui/steps_modal/CURRENT_STEP_set')<Step | null>();
 
-export const stepsModalAdvanceStep = createAction('ui/steps_modal/advance_step');
+export const stepsModalAdvanceStep = createAction('ui/steps_modal/advance_step')();
 
-export const stepsModalReset = createAction('ui/steps_modal/reset');
+export const stepsModalReset = createAction('ui/steps_modal/reset')();
 
 export const startToggleTokenLockSteps: ThunkCreator = (token: Token, isUnlocked: boolean) => {
     return async dispatch => {

@@ -1,9 +1,9 @@
 import React from 'react';
 import renderer from 'react-test-renderer';
-import { ThemeProvider } from 'styled-components';
 
 import { TokenIcon } from '../../../../components/common/icons/token_icon';
 import { DefaultTheme } from '../../../../themes/default_theme';
+import { ThemeProvider } from '../../../../themes/theme_provider';
 
 const theme = new DefaultTheme();
 
